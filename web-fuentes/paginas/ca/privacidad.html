@@ -1,0 +1,82 @@
+<section class="seccion">
+  <div class="contenedor texto-largo">
+    <div class="antetitulo">Política de privadesa</div>
+    <h1>La teva intimitat, explicada amb claredat</h1>
+    <p>Última actualització: 28 de novembre de 2026. En cas de dubte, preval la versió en castellà.</p>
+
+    <div class="ejemplo" style="margin-bottom:24px">
+      <strong>En resum</strong>
+      TuEscudo funciona gairebé tot dins del teu mòbil. No et demana compte, ni nom, ni correu per funcionar, no té anuncis i no ven dades. Quan necessita preguntar alguna cosa fora del mòbil (per exemple, si un web és perillós), envia només l'imprescindible i mai el text dels teus missatges.
+    </div>
+
+    <h2>1. Qui n'és el responsable</h2>
+    <p>TuEscudo és un projecte gratuït i sense ànim de lucre. Responsable del tractament: Jens Campoy. Per a qualsevol dubte sobre les teves dades, o per exercir els teus drets, escriu a <a href="mailto:info@tuescudo.es">info@tuescudo.es</a>. Et respondrem en un termini màxim d'un mes.</p>
+
+    <h2>2. El que es queda al teu mòbil</h2>
+    <p>Aquestes dades es tracten només dins del teu telèfon i no en surten:</p>
+    <ul>
+      <li><strong>Avisos dels teus missatges i correus</strong>: TuEscudo llegeix l'avís que mostra el mòbil per buscar enllaços d'estafa. El text no s'envia enlloc.</li>
+      <li><strong>Llista d'apps instal·lades i els seus permisos</strong>, per avisar-te de les perilloses.</li>
+      <li><strong>Trucades entrants</strong> de números que no són als teus contactes, per bloquejar les comercials o de pagament. TuEscudo no llegeix els teus contactes ni guarda un registre de trucades.</li>
+      <li><strong>Nom de la wifi</strong> a la qual et connectes, per saber si és pública o si n'imita una de confiança. Android només deixa veure aquest nom a les apps amb permís d'ubicació; TuEscudo no fa servir, no guarda ni envia la teva ubicació.</li>
+      <li><strong>Missatges que tu decideixes revisar</strong> i el resultat, a la safata de revisats. S'esborren sols passat el temps que triïs.</li>
+      <li><strong>Webs perillosos que l'escut ha bloquejat</strong>, perquè els puguis consultar o en permetis algun.</li>
+      <li><strong>Persona de confiança</strong> que tries (nom i telèfon), per obrir WhatsApp amb un missatge escrit quan tu ho demanis.</li>
+    </ul>
+
+    <h2>3. El que surt del mòbil, i per què</h2>
+    <div class="envoltura-tabla">
+    <table class="tabla">
+      <thead><tr><th>Per a què</th><th>Què s'envia</th><th>A qui</th></tr></thead>
+      <tbody>
+        <tr><td>Saber si un web és perillós (missatges i QR)</td><td>Només el nom del web (per exemple, <code>correus-entrega.example</code>), mai el missatge</td><td>Cloudflare (servei de seguretat DNS), Control D i el registre públic de dominis RDAP</td></tr>
+        <tr><td>Avisos compartits entre usuaris (es poden treure a Ajustos)</td><td>Quan un missatge és una estafa: la web de l'enllaç i un codi tret del text, del qual no es pot tornar a llegir el missatge. Mai el missatge, qui l'envia ni les teves dades. Va amb un identificador aleatori de l'app, per comptar cada mòbil una sola vegada</td><td>El servidor de TuEscudo</td></tr>
+        <tr><td>Escut contra webs perillosos i anuncis enganyosos</td><td>Els noms dels webs que obren les apps, xifrats</td><td>El servidor de TuEscudo i, si no respon, AdGuard DNS</td></tr>
+        <tr><td>Connexió xifrada a les wifis públiques (VPN)</td><td>El teu trànsit d'internet, xifrat, mentre ets en aquella wifi</td><td>El servidor de TuEscudo</td></tr>
+        <tr><td>Avisar-te si el teu correu apareix en una filtració</td><td>L'adreça de correu que tu escrius a «Vigilar les meves dades»</td><td>XposedOrNot</td></tr>
+        <tr><td>Comprovar si una contrasenya s'ha filtrat</td><td>Només els 5 primers caràcters d'una empremta de la contrasenya: la contrasenya no surt mai del mòbil</td><td>Have I Been Pwned (Pwned Passwords)</td></tr>
+        <tr><td>Avisos d'estafes que circulen</td><td>Res personal: l'app descarrega la llista</td><td>INCIBE, Maldita.es i ransomware.live</td></tr>
+        <tr><td>Llistes de webs d'estafa actualitzades</td><td>Res personal: l'app descarrega la llista</td><td>GitHub (allotjament de la llista de TuEscudo)</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h2>4. El servidor de TuEscudo</h2>
+    <p>El servidor és en un centre de dades d'Oracle Cloud a Madrid (Unió Europea). Fa dues coses: l'escut de noms de webs i la connexió xifrada de les wifis públiques.</p>
+    <ul>
+      <li><strong>No guarda l'historial dels webs</strong> que visites: el registre de consultes està desactivat i les adreces IP s'anonimitzen a les estadístiques, que només són totals.</li>
+      <li>Per a la connexió xifrada, en donar-se d'alta el mòbil envia una <strong>clau pública</strong> creada al mateix mòbil. El servidor guarda aquesta clau, l'adreça interna que li assigna i l'hora de l'última connexió, perquè funcioni. No sap qui ets.</li>
+      <li>Perquè el servei continuï sent gratuït, el servidor només compta el <strong>trànsit total del mes</strong>, sense separar per persones ni per webs.</li>
+  <li><strong>Avisos compartits</strong>: desa la web o el codi del missatge i un resum de l'identificador de l'app, que no es pot relacionar amb ningú. Quan diversos mòbils avisen del mateix, es bloqueja per a tothom. S'esborra als 15 dies i la IP no es desa.</li>
+    </ul>
+
+    <h2>5. Base legal</h2>
+    <p>Tractem aquestes dades perquè són necessàries per donar-te el servei que demanes en instal·lar i fer servir l'app (article 6.1.b del Reglament general de protecció de dades). Els permisos del mòbil els dones tu i els pots treure quan vulguis des dels ajustos del telèfon. Els avisos compartits es basen en l'interès legítim de protegir tots els usuaris de les estafes (article 6.1.f); els pots treure quan vulguis a Ajustos → Missatges que reviso.</p>
+
+    <h2>6. Durant quant de temps</h2>
+    <ul>
+      <li>Dades del mòbil: fins que les esborres o desinstal·les l'app.</li>
+      <li>Alta a la connexió xifrada: mentre facis servir l'app. S'esborra sola als 90 dies sense connectar-se.</li>
+      <li>Consultes a l'escut: no es guarden.</li>
+  <li>Avisos compartits: 15 dies.</li>
+    </ul>
+
+    <h2>7. Els teus drets, de manera senzilla</h2>
+    <p>TuEscudo gairebé no guarda res teu, però la llei et dona drets sobre el poc que tracta, i així els pots fer servir:</p>
+    <ul>
+      <li><strong>El que és al teu mòbil</strong> (avisos, webs bloquejats, la teva persona de confiança…) és només teu: ho esborres desinstal·lant l'app o esborrant-ne les dades als ajustos del mòbil.</li>
+      <li><strong>El que és al servidor</strong> és només la clau de la connexió xifrada, sense el teu nom ni res que t'identifiqui, i s'esborra sola als 90 dies sense fer-se servir. Si vols que l'esborrem abans, escriu-nos.</li>
+      <li><strong>El correu que vigiles</strong> a «Vigilar les meves dades» només s'envia a XposedOrNot per comprovar filtracions; nosaltres no el guardem.</li>
+    </ul>
+    <p>Per a qualsevol pregunta, o per demanar que vegem, corregim o esborrem alguna cosa, escriu a <a href="mailto:info@tuescudo.es">info@tuescudo.es</a>. Si creus que no hem respectat els teus drets, pots reclamar davant l'Agència Espanyola de Protecció de Dades (<a href="https://www.aepd.es">aepd.es</a>).</p>
+
+    <h2>8. Menors</h2>
+    <p>TuEscudo està pensada per a persones adultes i no recull dades de menors conscientment.</p>
+
+    <h2>9. Aquest web</h2>
+    <p>Aquest web no fa servir galetes, ni analítica, ni rastrejadors, ni carrega res de tercers. No guarda res al teu navegador.</p>
+
+    <h2>10. Canvis</h2>
+    <p>Si canviem aquesta política, ho direm aquí amb la data d'actualització i, si el canvi és important, també a l'app.</p>
+  </div>
+</section>

@@ -1,0 +1,304 @@
+<section class="portada" id="inicio">
+  <div class="contenedor">
+    <div>
+      <span class="etiqueta">{{i:sparkles}} Gratis · Sense anuncis · Sense subscripció</span>
+      <h1>Tu a la teva.<br><span class="resaltado">TuEscudo et protegeix.</span></h1>
+      <p class="entradilla">La teva seguretat al mòbil, sense complicacions. TuEscudo revisa per tu missatges, codis QR, wifis, trucades i apps, i t'avisa amb paraules clares abans que caiguis en una estafa.</p>
+      <div class="acciones">
+        <a class="boton boton-principal" href="#descargar">{{i:download}} Descarrega-la gratis</a>
+        <a class="boton boton-secundario" href="#que-hace">Mira com funciona {{i:arrow-right}}</a>
+      </div>
+      <ul class="sellos">
+        <li>{{i:circle-check}} Sense saber res de tecnologia</li>
+        <li>{{i:circle-check}} Sense registrar-te</li>
+        <li>{{i:circle-check}} Funciona sola</li>
+        <li>{{i:circle-check}} Les teves dades, al teu mòbil</li>
+      </ul>
+    </div>
+
+    <div class="escena" aria-label="Així es veu TuEscudo al mòbil">
+      <div class="movil movil-a derecho" aria-hidden="true"><div class="pantalla pantalla-inicio">
+        <div class="p-barra"><span>10:30</span><span>{{i:lock}}{{i:signal}}{{i:battery-full}}</span></div>
+        <div class="p-cab p-cab-inicio"><span class="p-ajustes">{{i:settings}}</span><svg><use href="#escudo"/></svg>TuEscudo</div>
+        <div class="p-ok">{{i:shield-check}} El teu mòbil està protegit</div>
+        <div class="p-rejilla p-rejilla-8">
+          <div class="p-mosaico">{{i:message-square-warning}}Analitzar missatges</div>
+          <div class="p-mosaico">{{i:wifi}}Wifi pública</div>
+          <div class="p-mosaico">{{i:scan-qr-code}}Escanejar QR</div>
+          <div class="p-mosaico">{{i:layout-grid}}Les meves apps</div>
+          <div class="p-mosaico">{{i:phone-off}}Bloqueig de trucades</div>
+          <div class="p-mosaico">{{i:key-round}}La meva llibreta</div>
+          <div class="p-mosaico">{{i:fingerprint}}Els meus comptes</div>
+          <div class="p-mosaico">{{i:user-search}}Les meves dades</div>
+        </div>
+        <div class="p-sos">SOS<b>017</b></div>
+      </div></div>
+      <div class="movil movil-b" role="img" aria-label="Avís vermell de TuEscudo davant d'un SMS d'estafa"><div class="pantalla" aria-hidden="true">
+        <div class="p-barra"><span>10:31</span><span>{{i:lock}}{{i:signal}}{{i:battery-full}}</span></div>
+        <div class="p-sms"><b>Correus</b><br>El seu paquet està retingut. Pagui 1,99 € aquí: correus-entrega.example/pagament</div>
+        <div class="p-alerta"><b>{{i:octagon-alert}} COMPTE! ESTAFA</b>Aquest enllaç porta a un web d'estafa. No l'obris ni paguis res.
+          <div class="p-botones"><span>ENTESOS</span><span>PREGUNTAR A LA MEVA FILLA</span></div>
+        </div>
+      </div></div>
+      <div class="flotante f1"><span class="chip-ico" style="background:var(--rojo-suave);color:var(--rojo)">{{i:ban}}</span><div>Web d'estafa bloquejat<small>correus-entrega.example</small></div></div>
+      <div class="flotante f2"><span class="chip-ico" style="background:var(--verde-suave);color:var(--verde)">{{i:wifi}}</span><div>Wifi pública xifrada<small>S'ha activat sola</small></div></div>
+      <div class="flotante f3"><span class="chip-ico" style="background:var(--azul-claro);color:var(--azul)">{{i:phone-off}}</span><div>Trucada comercial bloquejada<small>400 123 456</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="que-hace">
+  <div class="contenedor">
+    <div class="titulo-centro">
+      <h2>Despreocupa't</h2>
+      <p>Seguretat, prevenció i ajuda en un mateix lloc. Tria què vols veure:</p>
+    </div>
+
+    <div class="pestanas" role="tablist" aria-label="Funcions de TuEscudo" data-pestanas>
+      <button class="pestana" role="tab" aria-selected="true" aria-controls="p-mensajes" id="t-mensajes">{{i:message-square-warning}} Missatges</button>
+      <button class="pestana" role="tab" aria-selected="false" aria-controls="p-qr" id="t-qr" tabindex="-1">{{i:scan-qr-code}} Codis QR</button>
+      <button class="pestana" role="tab" aria-selected="false" aria-controls="p-wifi" id="t-wifi" tabindex="-1">{{i:wifi}} Wifi pública</button>
+      <button class="pestana" role="tab" aria-selected="false" aria-controls="p-llamadas" id="t-llamadas" tabindex="-1">{{i:phone-off}} Trucades</button>
+      <button class="pestana" role="tab" aria-selected="false" aria-controls="p-apps" id="t-apps" tabindex="-1">{{i:layout-grid}} Apps</button>
+      <button class="pestana" role="tab" aria-selected="false" aria-controls="p-cuentas" id="t-cuentas" tabindex="-1">{{i:key-round}} Contrasenyes</button>
+    </div>
+
+    <article class="panel" role="tabpanel" id="p-mensajes" aria-labelledby="t-mensajes">
+      <div>
+        <div class="icono-grande">{{i:message-square-warning}}</div>
+        <h3>Aquest missatge és una estafa?</h3>
+        <p><strong>Analitzar missatges</strong> revisa els enllaços dels teus SMS i correus. Si porten a un web d'estafa, t'avisa en vermell abans que l'obris.</p>
+        <ul class="lista-ok">
+          <li>{{i:check}} <span>Revisa els enllaços dels teus <strong>SMS, Gmail i Outlook</strong> tan bon punt arriben, i els de <strong>WhatsApp i altres apps</strong> si tries TuEscudo com a navegador.</span></li>
+          <li>{{i:check}} <span>Els compara amb <strong>més de 150.000 webs d'estafa</strong> que s'actualitzen cada poques hores, i amb els <strong>avisos d'altres usuaris</strong>: si diversos reben el mateix SMS fals, es bloqueja per a tothom.</span></li>
+          <li>{{i:check}} <span>Detecta els trucs de sempre: <strong>webs acabades de crear</strong> i <strong>imitacions</strong> de webs conegudes (el-periodico.com, elperiodic0.com, lletres d'altres alfabets…).</span></li>
+          <li>{{i:check}} <span>Dubtes d'un missatge? <strong>Comparteix-lo, enganxa'l o dicta'l.</strong></span></li>
+          <li>{{i:check}} <span><strong>El text dels teus missatges no surt del mòbil</strong>: només es consulta el nom de la web.</span></li>
+        </ul>
+        <a class="boton boton-suave" href="guias/mensajes-falsos.html">{{i:book-open}} Com reconèixer els missatges falsos</a>
+      </div>
+      <div class="lado-movil"><div class="movil" aria-hidden="true"><div class="pantalla">
+        <div class="p-barra"><span>12:05</span><span>{{i:signal}}{{i:battery-full}}</span></div>
+        <div class="p-tit">Missatges</div>
+        <div class="p-sms"><b>DGT</b><br>Té una multa de 50 €. Pagui avui amb un 50 % de descompte: dgt-multes-pagament.example</div>
+        <div class="p-veredicto p-rojo">{{i:octagon-alert}} Perill: web d'estafa</div>
+        <div class="p-caja">La DGT no cobra mai multes per SMS.<small>No obris l'enllaç ni paguis res.</small></div>
+      </div></div></div>
+    </article>
+
+    <article class="panel" role="tabpanel" id="p-qr" aria-labelledby="t-qr" hidden>
+      <div>
+        <div class="icono-grande">{{i:scan-qr-code}}</div>
+        <h3>Aquest QR és segur?</h3>
+        <p><strong>Escanejar QR</strong> t'explica què fa cada codi abans d'obrir-lo: si obre un web i si és perillós, si et connecta a una wifi, si demana un pagament o si instal·la una app.</p>
+        <ul class="lista-ok">
+          <li>{{i:check}} Et diu a quin web porta abans d'obrir-lo, i si és d'estafa o es va crear fa pocs dies.</li>
+          <li>{{i:check}} Entén els QR de wifi, de pagaments, de criptomonedes, de contactes i d'instal·lar apps.</li>
+          <li>{{i:check}} Amb una wifi, et connecta amb un toc; si imita la de casa teva, t'atura.</li>
+          <li>{{i:check}} Els pagaments en criptomonedes i les apps desconegudes surten marcats com a perill.</li>
+        </ul>
+        <a class="boton boton-suave" href="guias/qr-trampa.html">{{i:book-open}} Els QR trampa</a>
+      </div>
+      <div class="lado-movil"><div class="movil" aria-hidden="true"><div class="pantalla">
+        <div class="p-barra"><span>09:40</span><span>{{i:signal}}{{i:battery-full}}</span></div>
+        <div class="p-tit">Escanejar QR</div>
+        <div class="p-veredicto p-ambar">{{i:triangle-alert}} Compte amb aquest codi</div>
+        <div class="p-caja"><small>Aquest codi obre el web:</small><b>pagament-aparcament.example</b></div>
+        <div class="p-caja"><small>Per què:</small>Es va crear fa 3 dies. Els webs de debò fa anys que existeixen.</div>
+        <div class="p-boton">No l'obris</div>
+      </div></div></div>
+    </article>
+
+    <article class="panel" role="tabpanel" id="p-wifi" aria-labelledby="t-wifi" hidden>
+      <div>
+        <div class="icono-grande">{{i:wifi}}</div>
+        <h3>Wifi pública sense por</h3>
+        <p>A la wifi d'un bar, un hotel o una estació, TuEscudo et protegeix amb <strong>la seva pròpia VPN</strong>, gratis i sense configurar res: tot el que fas viatja xifrat pel nostre servidor a Espanya i ningú proper ho pot veure.</p>
+        <ul class="lista-ok">
+          <li>{{i:check}} La VPN s'activa sola en entrar en una wifi oberta i s'apaga en sortir-ne.</li>
+          <li>{{i:check}} Servidor propi a Madrid, sense publicitat i sense guardar quins webs visites.</li>
+          <li>{{i:check}} Avisa si algú crea una wifi falsa amb el nom de la teva.</li>
+          <li>{{i:check}} A casa i amb dades, un escut lleuger treu els anuncis enganyosos i bloqueja els webs d'estafa, sense treure't velocitat.</li>
+        </ul>
+        <a class="boton boton-suave" href="guias/wifi-publica.html">{{i:book-open}} Riscos de la wifi pública</a>
+      </div>
+      <div class="lado-movil"><div class="movil" aria-hidden="true"><div class="pantalla">
+        <div class="p-barra"><span>17:12</span><span>{{i:lock}}{{i:wifi}}{{i:battery-full}}</span></div>
+        <div class="p-tit">Protecció wifi pública</div>
+        <div class="p-veredicto p-verde">{{i:lock}} Protecció completa activada</div>
+        <div class="p-caja">Ets en una wifi pública: tot el que fas va xifrat, sense publicitat ni webs d'estafa.</div>
+        <div class="p-caja"><small>Wifi</small><b>Cafeteria-Gratis</b> · sense contrasenya</div>
+      </div></div></div>
+    </article>
+
+    <article class="panel" role="tabpanel" id="p-llamadas" aria-labelledby="t-llamadas" hidden>
+      <div>
+        <div class="icono-grande">{{i:phone-off}}</div>
+        <h3>Adeu a les trucades que molesten</h3>
+        <p><strong>Bloqueig de trucades</strong> atura les comercials i les de pagament, i t'avisa dels números ocults o de l'estranger. Els teus contactes sempre sonen.</p>
+        <ul class="lista-ok">
+          <li>{{i:check}} Bloqueja les comercials, que des d'octubre de 2026 comencen per 400.</li>
+          <li>{{i:check}} Atura els números de pagament 803, 806, 807, 905 i 907.</li>
+          <li>{{i:check}} Bloqueja un número concret o una sèrie sencera: tots els que comencen igual, o un país complet.</li>
+          <li>{{i:check}} T'avisa dels números ocults i de l'estranger abans que responguis.</li>
+          <li>{{i:check}} <strong>Codi privat:</strong> si mentre parles t'arriba un codi del banc o de WhatsApp, una pantalla vermella el tapa quan mires el mòbil. Si truca un desconegut, a més vibra i t'ho diu una veu a l'orella.</li>
+        </ul>
+        <a class="boton boton-suave" href="guias/llamadas-falsas.html">{{i:book-open}} Les trucades falses</a>
+      </div>
+      <div class="lado-movil"><div class="movil" aria-hidden="true"><div class="pantalla">
+        <div class="p-barra"><span>16:48</span><span>{{i:signal}}{{i:battery-full}}</span></div>
+        <div class="p-llamada">Trucada entrant<div class="num">+225 07 12 34 56</div>Costa d'Ivori<br><span class="etq">{{i:triangle-alert}} De l'estranger</span></div>
+        <div class="p-noti">{{i:phone-off}} Comercial bloquejada · 400 123 456</div>
+      </div></div></div>
+    </article>
+
+    <article class="panel" role="tabpanel" id="p-apps" aria-labelledby="t-apps" hidden>
+      <div>
+        <div class="icono-grande">{{i:layout-grid}}</div>
+        <h3>Apps perilloses, fora</h3>
+        <p><strong>Anàlisi de les meves apps</strong> t'avisa de les apps perilloses: falsos netejadors, lectors de PDF amb trampa o apps que demanen permisos que no necessiten.</p>
+        <ul class="lista-ok">
+          <li>{{i:check}} Revisa totes les teves apps i avisa de les perilloses, amb un botó per treure-les.</li>
+          <li>{{i:check}} Salta una alarma si et fan instal·lar una app de control remot o donar-li permisos especials.</li>
+          <li>{{i:check}} T'ensenya els permisos que sobren: una llanterna no necessita el teu micròfon.</li>
+          <li>{{i:check}} També vigila les apps noves que instal·lis a partir d'avui.</li>
+        </ul>
+        <a class="boton boton-suave" href="guias/apps-peligrosas.html">{{i:book-open}} Apps falses i control remot</a>
+      </div>
+      <div class="lado-movil"><div class="movil" aria-hidden="true"><div class="pantalla">
+        <div class="p-barra"><span>11:20</span><span>{{i:signal}}{{i:battery-full}}</span></div>
+        <div class="p-alerta"><b>{{i:octagon-alert}} T'HAN DEMANAT QUE INSTAL·LIS AIXÒ?</b>Amb aquesta app poden veure la teva pantalla i fer servir el teu banc. Si t'ho ha demanat algú per telèfon, és una estafa.
+          <div class="p-botones"><span>TREU L'APP</span><span>L'HE INSTAL·LADA JO</span></div>
+        </div>
+      </div></div></div>
+    </article>
+
+    <article class="panel" role="tabpanel" id="p-cuentas" aria-labelledby="t-cuentas" hidden>
+      <div>
+        <div class="icono-grande">{{i:key-round}}</div>
+        <h3>Les teves contrasenyes, guardades i recordades</h3>
+        <p>Oblida't d'apuntar-les en un paper. <strong>La meva llibreta xifrada</strong> deixa el teu mòbil a punt perquè creï una contrasenya segura cada vegada que et registres, la guardi i l'ompli sola la propera vegada. S'obre amb la teva empremta.</p>
+        <ul class="lista-ok">
+          <li>{{i:check}} No has de recordar cap contrasenya: es guarden xifrades al teu mòbil.</li>
+          <li>{{i:check}} T'avisa si alguna contrasenya ja s'ha filtrat.</li>
+          <li>{{i:check}} <strong>Protecció dels meus comptes</strong> et guia, i t'ho llegeix en veu alta, per activar la verificació en dos passos a WhatsApp, Google i més.</li>
+        </ul>
+        <a class="boton boton-suave" href="guias/contrasenas.html">{{i:book-open}} Contrasenyes sense complicacions</a>
+      </div>
+      <div class="lado-movil"><div class="movil" aria-hidden="true"><div class="pantalla">
+        <div class="p-barra"><span>19:02</span><span>{{i:signal}}{{i:battery-full}}</span></div>
+        <div class="p-tit">Protecció dels meus comptes</div>
+        <div class="p-caja p-fila">{{i:circle-check}}<div><b>WhatsApp</b><small>Dos passos activats</small></div></div>
+        <div class="p-caja p-fila">{{i:circle-check}}<div><b>Google</b><small>Dos passos activats</small></div></div>
+        <div class="p-caja p-fila">{{i:info}}<div><b>Facebook</b><small>T'ensenyo com, pas a pas</small></div></div>
+        <div class="p-boton">{{i:volume-2}} Llegeix-m'ho en veu alta</div>
+      </div></div></div>
+    </article>
+
+    <h3 class="titulo-extras">I a més…</h3>
+    <div class="extras">
+      <div class="extra"><span class="chip-ico">{{i:user-search}}</span><div><h3>Vigilar les meves dades</h3><p>Comprova si el teu correu apareix en filtracions de dades, també en les que es venen a la dark web, i et diu què has de fer.</p></div></div>
+      <div class="extra"><span class="chip-ico">{{i:heart-pulse}}</span><div><h3>Revisar el mòbil</h3><p>Bloqueig, actualitzacions, espai… cada problema amb el seu botó per arreglar-lo.</p></div></div>
+      <div class="extra"><span class="chip-ico">{{i:bell-ring}}</span><div><h3>Avisos de seguretat</h3><p>Les estafes que circulen ara a Espanya, perquè no t'enganxin.</p></div></div>
+      <div class="extra"><span class="chip-ico">{{i:users}}</span><div><h3>Persona de confiança</h3><p>Pregunta a la teva família per WhatsApp amb un toc i el missatge ja escrit.</p></div></div>
+      <div class="extra"><span class="chip-ico">{{i:life-buoy}}</span><div><h3>Botó SOS 017</h3><p>Sempre a la vista: ajuda gratuïta de l'INCIBE amb un toc.</p></div></div>
+      <div class="extra"><span class="chip-ico">{{i:volume-2}}</span><div><h3>Fàcil de veure i d'escoltar</h3><p>Cada explicació es pot escoltar en veu alta. I si ho prefereixes, lletra grossa i alt contrast.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="franja-oscura" id="como-funciona">
+  <div class="contenedor">
+    <h2>Els estafadors busquen <span class="rojo">víctimes fàcils</span>. Amb TuEscudo, <span class="verde">no ho ets</span>.</h2>
+    <p>No has de saber res de tecnologia: TuEscudo treballa en silenci i només apareix quan hi ha alguna cosa que has de saber.</p>
+    <h3 class="subtitulo">Protegeix-te en 3 passos</h3>
+    <ol class="pasos">
+      <li><h3>Instal·la TuEscudo</h3><p>És gratis. No demana compte, ni nom, ni correu.</p></li>
+      <li><h3>Segueix els passos</h3><p>Et demana els permisos un per un i t'explica per a què serveix cadascun.</p></li>
+      <li><h3>Oblida-te'n</h3><p>A partir d'aquí treballa sola, a casa, al carrer i en qualsevol wifi.</p></li>
+    </ol>
+    <h3 class="subtitulo">S'adapta sola a on ets</h3>
+    <div class="niveles">
+      <div class="nivel"><span class="chip-ico">{{i:house}}</span><div><b>A casa</b><span>Escut lleuger: sense anuncis enganyosos ni webs d'estafa.</span></div></div>
+      <div class="nivel"><span class="chip-ico">{{i:signal}}</span><div><b>Amb dades mòbils</b><span>La mateixa protecció pel carrer.</span></div></div>
+      <div class="nivel"><span class="chip-ico">{{i:coffee}}</span><div><b>En una wifi pública</b><span>Connexió xifrada automàtica.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion seccion-suave" id="informate">
+  <div class="contenedor">
+    <div class="cabeza">
+      <div>
+        <div class="antetitulo">{{i:newspaper}} Informa-te'n</div>
+        <h2>Estafes que circulen ara</h2>
+      </div>
+      <div class="selector" role="tablist" aria-label="Avisos o guies" data-pestanas>
+        <button class="pestana" role="tab" aria-selected="true" aria-controls="c-avisos" id="t-avisos">{{i:bell-ring}} Avisos i notícies</button>
+        <button class="pestana" role="tab" aria-selected="false" aria-controls="c-guias" id="t-guias" tabindex="-1">{{i:book-open}} Guies</button>
+      </div>
+    </div>
+    <div class="carrusel" id="c-avisos" role="tabpanel" aria-labelledby="t-avisos" tabindex="0">{{AVISOS}}</div>
+    <div class="carrusel" id="c-guias" role="tabpanel" aria-labelledby="t-guias" tabindex="0" hidden>{{GUIAS}}</div>
+    <div class="pie-carrusel">
+      <div class="flechas"><button class="flecha" type="button" data-carrusel="-1" aria-label="Anteriors">{{i:chevron-left}}</button><button class="flecha" type="button" data-carrusel="1" aria-label="Següents">{{i:chevron-right}}</button></div>
+      <div class="acciones" style="margin:0">
+        <a class="boton boton-secundario" href="avisos.html">{{i:bell-ring}} Tots els avisos</a>
+        <a class="boton boton-secundario" href="guias/index.html">{{i:book-open}} Totes les guies</a>
+        <a class="boton boton-principal" href="descargas/guia-tuescudo.pdf" download>{{i:printer}} Guia en PDF</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="familias">
+  <div class="contenedor duo">
+    <div class="bloque">
+      <div class="antetitulo">{{i:hand-heart}} Per a famílies</div>
+      <h2>L'instal·les a algú de la teva família?</h2>
+      <p>Deu minuts junts i queda protegit per sempre.</p>
+      <ol class="lista-num">
+        <li><div><b>Instal·leu-la junts.</b> Tot està explicat a la pantalla i en veu alta.</div></li>
+        <li><div><b>Posa't com a persona de confiança.</b> Quan alguna cosa li sembli estranya, un botó li obre WhatsApp per preguntar-te.</div></li>
+        <li><div><b>Feu una prova.</b> Escanegeu un QR o compartiu un missatge per veure com avisa.</div></li>
+      </ol>
+      <a class="boton boton-suave" href="descargas/guia-tuescudo.pdf" download>{{i:printer}} Deixa-li la guia impresa</a>
+    </div>
+    <div class="bloque" id="privacidad">
+      <div class="antetitulo">{{i:lock}} La teva intimitat</div>
+      <h2>El que TuEscudo no fa</h2>
+      <p>Una app de seguretat ha de ser la primera a respectar-te.</p>
+      <ul class="lista-escudo">
+        <li>{{i:user-round-x}} No et demana compte, ni nom, ni correu.</li>
+        <li>{{i:mail}} No envia el text dels teus missatges fora del mòbil.</li>
+        <li>{{i:eye-off}} No guarda un historial dels webs que visites.</li>
+        <li>{{i:ban}} No té anuncis ni ven les teves dades.</li>
+      </ul>
+      <a class="boton boton-suave" href="privacidad.html">{{i:shield-check}} Política de privadesa</a>
+    </div>
+  </div>
+</section>
+
+<section class="seccion seccion-suave preguntas" id="preguntas">
+  <div class="contenedor">
+    <div class="titulo-centro"><h2>Preguntes freqüents</h2></div>
+    <div class="preguntas-rejilla">
+      <details><summary>De debò que és gratis? {{i:chevron-down}}</summary><div><p>Sí. No té anuncis, ni compres dins l'app, ni subscripció.</p></div></details>
+      <details><summary>Funciona al meu mòbil? {{i:chevron-down}}</summary><div><p>En mòbils Android des de la versió 8: Samsung, Xiaomi, Oppo, Motorola i altres. De moment no hi ha versió per a iPhone.</p></div></details>
+      <details><summary>En quins idiomes està? {{i:chevron-down}}</summary><div><p>En castellà, català, basc i gallec. L'app fa servir l'idioma del teu mòbil, i el pots canviar als seus ajustos.</p></div></details>
+      <details><summary>Gasta bateria o treu velocitat? {{i:chevron-down}}</summary><div><p>No. A casa i amb dades només revisa els noms dels webs, no el que descarregues. La connexió xifrada només s'activa a les wifis públiques.</p></div></details>
+      <details><summary>He de fer alguna cosa cada dia? {{i:chevron-down}}</summary><div><p>No. Treballa sola i només t'avisa quan hi ha alguna cosa que has de saber.</p></div></details>
+      <details><summary>Substitueix l'antivirus? {{i:chevron-down}}</summary><div><p>Se centra en el que causa més estafes: missatges, enllaços, QR, wifis, trucades i apps. Pots tenir tots dos.</p></div></details>
+      <details><summary>Crec que m'han estafat, què faig? {{i:chevron-down}}</summary><div><p>Truca al <a href="tel:017">017</a> i al teu banc si vas donar dades de pagament. Tens tots els passos en <a href="guias/me-han-estafado.html">aquesta guia</a>.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="descargar">
+  <div class="contenedor">
+    <div class="final-banda">
+      <div><h2>Activa ara el teu escut</h2><p>Tu a la teva. TuEscudo et protegeix.</p></div>
+      <div><a class="boton boton-claro" href="#descargar" aria-disabled="true">{{i:download}} Aviat a Google Play</a><span class="nota-boton">Estem acabant les últimes proves.</span></div>
+    </div>
+  </div>
+</section>

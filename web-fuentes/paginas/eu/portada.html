@@ -1,0 +1,304 @@
+<section class="portada" id="inicio">
+  <div class="contenedor">
+    <div>
+      <span class="etiqueta">{{i:sparkles}} Doan · Iragarkirik gabe · Harpidetzarik gabe</span>
+      <h1>Zu zeurera.<br><span class="resaltado">TuEscudok babesten zaitu.</span></h1>
+      <p class="entradilla">Zure segurtasuna mugikorrean, erraz. TuEscudok zure ordez berrikusten ditu mezuak, QR kodeak, wifiak, deiak eta aplikazioak, eta hitz argiz ohartarazten dizu iruzur batean erori aurretik.</p>
+      <div class="acciones">
+        <a class="boton boton-principal" href="#descargar">{{i:download}} Deskargatu doan</a>
+        <a class="boton boton-secundario" href="#que-hace">Ikusi nola dabilen {{i:arrow-right}}</a>
+      </div>
+      <ul class="sellos">
+        <li>{{i:circle-check}} Teknologiaz ezer jakin gabe</li>
+        <li>{{i:circle-check}} Erregistratu gabe</li>
+        <li>{{i:circle-check}} Berez dabil</li>
+        <li>{{i:circle-check}} Zure datuak, zure mugikorrean</li>
+      </ul>
+    </div>
+
+    <div class="escena" aria-label="Horrela ikusten da TuEscudo mugikorrean">
+      <div class="movil movil-a derecho" aria-hidden="true"><div class="pantalla pantalla-inicio">
+        <div class="p-barra"><span>10:30</span><span>{{i:lock}}{{i:signal}}{{i:battery-full}}</span></div>
+        <div class="p-cab p-cab-inicio"><span class="p-ajustes">{{i:settings}}</span><svg><use href="#escudo"/></svg>TuEscudo</div>
+        <div class="p-ok">{{i:shield-check}} Zure mugikorra babestuta dago</div>
+        <div class="p-rejilla p-rejilla-8">
+          <div class="p-mosaico">{{i:message-square-warning}}Mezuak aztertu</div>
+          <div class="p-mosaico">{{i:wifi}}Wifi publikoa</div>
+          <div class="p-mosaico">{{i:scan-qr-code}}QR eskaneatu</div>
+          <div class="p-mosaico">{{i:layout-grid}}Nire aplikazioak</div>
+          <div class="p-mosaico">{{i:phone-off}}Deien blokeoa</div>
+          <div class="p-mosaico">{{i:key-round}}Nire koadernoa</div>
+          <div class="p-mosaico">{{i:fingerprint}}Nire kontuak</div>
+          <div class="p-mosaico">{{i:user-search}}Nire datuak</div>
+        </div>
+        <div class="p-sos">SOS<b>017</b></div>
+      </div></div>
+      <div class="movil movil-b" role="img" aria-label="TuEscudoren abisu gorria iruzur-SMS baten aurrean"><div class="pantalla" aria-hidden="true">
+        <div class="p-barra"><span>10:31</span><span>{{i:lock}}{{i:signal}}{{i:battery-full}}</span></div>
+        <div class="p-sms"><b>Correos</b><br>Zure paketea atxikita dago. Ordaindu 1,99 € hemen: correos-entrega.example/ordainketa</div>
+        <div class="p-alerta"><b>{{i:octagon-alert}} KONTUZ! IRUZURRA</b>Esteka honek iruzur-webgune batera darama. Ez ireki eta ez ordaindu ezer.
+          <div class="p-botones"><span>ULERTUTA</span><span>NIRE ALABARI GALDETU</span></div>
+        </div>
+      </div></div>
+      <div class="flotante f1"><span class="chip-ico" style="background:var(--rojo-suave);color:var(--rojo)">{{i:ban}}</span><div>Iruzur-webgunea blokeatuta<small>correos-entrega.example</small></div></div>
+      <div class="flotante f2"><span class="chip-ico" style="background:var(--verde-suave);color:var(--verde)">{{i:wifi}}</span><div>Wifi publikoa zifratuta<small>Berez piztu da</small></div></div>
+      <div class="flotante f3"><span class="chip-ico" style="background:var(--azul-claro);color:var(--azul)">{{i:phone-off}}</span><div>Dei komertziala blokeatuta<small>400 123 456</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="que-hace">
+  <div class="contenedor">
+    <div class="titulo-centro">
+      <h2>Lasai egon</h2>
+      <p>Segurtasuna, prebentzioa eta laguntza leku berean. Aukeratu zer ikusi nahi duzun:</p>
+    </div>
+
+    <div class="pestanas" role="tablist" aria-label="TuEscudoren funtzioak" data-pestanas>
+      <button class="pestana" role="tab" aria-selected="true" aria-controls="p-mensajes" id="t-mensajes">{{i:message-square-warning}} Mezuak</button>
+      <button class="pestana" role="tab" aria-selected="false" aria-controls="p-qr" id="t-qr" tabindex="-1">{{i:scan-qr-code}} QR kodeak</button>
+      <button class="pestana" role="tab" aria-selected="false" aria-controls="p-wifi" id="t-wifi" tabindex="-1">{{i:wifi}} Wifi publikoa</button>
+      <button class="pestana" role="tab" aria-selected="false" aria-controls="p-llamadas" id="t-llamadas" tabindex="-1">{{i:phone-off}} Deiak</button>
+      <button class="pestana" role="tab" aria-selected="false" aria-controls="p-apps" id="t-apps" tabindex="-1">{{i:layout-grid}} Aplikazioak</button>
+      <button class="pestana" role="tab" aria-selected="false" aria-controls="p-cuentas" id="t-cuentas" tabindex="-1">{{i:key-round}} Pasahitzak</button>
+    </div>
+
+    <article class="panel" role="tabpanel" id="p-mensajes" aria-labelledby="t-mensajes">
+      <div>
+        <div class="icono-grande">{{i:message-square-warning}}</div>
+        <h3>Mezu hori iruzurra da?</h3>
+        <p><strong>Mezuak aztertu</strong> atalak zure SMSen eta posta elektronikoen estekak berrikusten ditu. Iruzur-webgune batera badaramate, gorriz ohartarazten dizu ireki aurretik.</p>
+        <ul class="lista-ok">
+          <li>{{i:check}} <span>Zure <strong>SMS, Gmail eta Outlook</strong> mezuetako estekak berrikusten ditu iristen diren unean, baita <strong>WhatsAppeko eta beste aplikazio batzuetakoak</strong> ere, TuEscudo nabigatzaile gisa aukeratzen baduzu.</span></li>
+          <li>{{i:check}} <span><strong>150.000 iruzur-webgune baino gehiagorekin</strong> alderatzen ditu (ordu gutxiro eguneratzen dira), eta <strong>beste erabiltzaileen abisuekin</strong>: hainbatek SMS faltsu bera jasotzen badute, guztientzat blokeatzen da.</span></li>
+          <li>{{i:check}} <span>Betiko trikimailuak antzematen ditu: <strong>sortu berri diren webguneak</strong> eta webgune ezagunen <strong>imitazioak</strong> (el-periodico.com, elperiodic0.com, beste alfabeto batzuetako letrak…).</span></li>
+          <li>{{i:check}} <span>Mezu batekin zalantzan? <strong>Partekatu, itsatsi edo diktatu.</strong></span></li>
+          <li>{{i:check}} <span><strong>Zure mezuen testua ez da mugikorretik ateratzen</strong>: webgunearen izena bakarrik kontsultatzen da.</span></li>
+        </ul>
+        <a class="boton boton-suave" href="guias/mensajes-falsos.html">{{i:book-open}} Nola antzeman mezu faltsuak</a>
+      </div>
+      <div class="lado-movil"><div class="movil" aria-hidden="true"><div class="pantalla">
+        <div class="p-barra"><span>12:05</span><span>{{i:signal}}{{i:battery-full}}</span></div>
+        <div class="p-tit">Mezuak</div>
+        <div class="p-sms"><b>DGT</b><br>50 €-ko isuna duzu. Ordaindu gaur % 50eko deskontuarekin: dgt-isunak-ordainketa.example</div>
+        <div class="p-veredicto p-rojo">{{i:octagon-alert}} Arriskua: iruzur-webgunea</div>
+        <div class="p-caja">DGTk ez du inoiz isunik kobratzen SMS bidez.<small>Ez ireki esteka eta ez ordaindu ezer.</small></div>
+      </div></div></div>
+    </article>
+
+    <article class="panel" role="tabpanel" id="p-qr" aria-labelledby="t-qr" hidden>
+      <div>
+        <div class="icono-grande">{{i:scan-qr-code}}</div>
+        <h3>QR hori segurua da?</h3>
+        <p><strong>QR eskaneatu</strong> atalak kode bakoitzak zer egiten duen azaltzen dizu ireki aurretik: webgune bat irekitzen duen eta arriskutsua den, wifi batera konektatzen zaituen, ordainketa bat eskatzen duen edo aplikazio bat instalatzen duen.</p>
+        <ul class="lista-ok">
+          <li>{{i:check}} Nora eramaten duen esaten dizu ireki aurretik, eta iruzurra den edo duela egun gutxi sortu zen.</li>
+          <li>{{i:check}} Wifiko, ordainketako, kriptomonetako, kontaktuetako eta aplikazioak instalatzeko QRak ulertzen ditu.</li>
+          <li>{{i:check}} Wifi batekin, ukitu batez konektatzen zaitu; zure etxekoa imitatzen badu, geldiarazi egiten zaitu.</li>
+          <li>{{i:check}} Kriptomonetako ordainketak eta aplikazio ezezagunak arrisku gisa markatuta ateratzen dira.</li>
+        </ul>
+        <a class="boton boton-suave" href="guias/qr-trampa.html">{{i:book-open}} Tranpa-QRak</a>
+      </div>
+      <div class="lado-movil"><div class="movil" aria-hidden="true"><div class="pantalla">
+        <div class="p-barra"><span>09:40</span><span>{{i:signal}}{{i:battery-full}}</span></div>
+        <div class="p-tit">QR eskaneatu</div>
+        <div class="p-veredicto p-ambar">{{i:triangle-alert}} Kontuz kode honekin</div>
+        <div class="p-caja"><small>Kode honek webgune hau irekitzen du:</small><b>aparkalekua-ordainketa.example</b></div>
+        <div class="p-caja"><small>Zergatik:</small>Duela 3 egun sortu zen. Benetako webguneek urteak daramatzate.</div>
+        <div class="p-boton">Ez ireki</div>
+      </div></div></div>
+    </article>
+
+    <article class="panel" role="tabpanel" id="p-wifi" aria-labelledby="t-wifi" hidden>
+      <div>
+        <div class="icono-grande">{{i:wifi}}</div>
+        <h3>Wifi publikoa beldurrik gabe</h3>
+        <p>Taberna, hotel edo geltoki bateko wifian, TuEscudok <strong>bere VPNarekin</strong> babesten zaitu, doan eta ezer konfiguratu gabe: egiten duzun guztia zifratuta doa Espainiako gure zerbitzaritik, eta inguruan dagoen inork ezin du ikusi.</p>
+        <ul class="lista-ok">
+          <li>{{i:check}} VPNa berez pizten da wifi ireki batean sartzean, eta itzali egiten da irtetean.</li>
+          <li>{{i:check}} Zerbitzari propioa Madrilen, publizitaterik gabe eta zein webgune bisitatzen dituzun gorde gabe.</li>
+          <li>{{i:check}} Ohartarazi egiten du norbaitek zure wifiaren izen bereko wifi faltsu bat sortzen badu.</li>
+          <li>{{i:check}} Etxean eta datuekin, ezkutu arin batek iragarki engainagarriak kentzen ditu eta iruzur-webguneak blokeatzen ditu, abiadurarik kendu gabe.</li>
+        </ul>
+        <a class="boton boton-suave" href="guias/wifi-publica.html">{{i:book-open}} Wifi publikoaren arriskuak</a>
+      </div>
+      <div class="lado-movil"><div class="movil" aria-hidden="true"><div class="pantalla">
+        <div class="p-barra"><span>17:12</span><span>{{i:lock}}{{i:wifi}}{{i:battery-full}}</span></div>
+        <div class="p-tit">Wifi publikoko babesa</div>
+        <div class="p-veredicto p-verde">{{i:lock}} Babes osoa aktibatuta</div>
+        <div class="p-caja">Wifi publiko batean zaude: egiten duzun guztia zifratuta doa, publizitaterik eta iruzur-webgunerik gabe.</div>
+        <div class="p-caja"><small>Wifia</small><b>Kafetegia-Doan</b> · pasahitzik gabe</div>
+      </div></div></div>
+    </article>
+
+    <article class="panel" role="tabpanel" id="p-llamadas" aria-labelledby="t-llamadas" hidden>
+      <div>
+        <div class="icono-grande">{{i:phone-off}}</div>
+        <h3>Agur traba egiten duten deiei</h3>
+        <p><strong>Deien blokeoa</strong> atalak dei komertzialak eta ordainpekoak geldiarazten ditu, eta zenbaki ezkutuez edo atzerrikoez ohartarazten dizu. Zure kontaktuek beti jotzen dute.</p>
+        <ul class="lista-ok">
+          <li>{{i:check}} Dei komertzialak blokeatzen ditu, 2026ko urritik 400rekin hasten direnak.</li>
+          <li>{{i:check}} 803, 806, 807, 905 eta 907 ordainpeko zenbakiak geldiarazten ditu.</li>
+          <li>{{i:check}} Zenbaki jakin bat edo serie oso bat blokeatzen du: berdin hasten diren guztiak, edo herrialde oso bat.</li>
+          <li>{{i:check}} Zenbaki ezkutuez eta atzerrikoez ohartarazten dizu erantzun aurretik.</li>
+          <li>{{i:check}} <strong>Kode pribatua:</strong> hitz egiten ari zarela bankuko edo WhatsAppeko kode bat iristen bazaizu, pantaila gorri batek estaltzen du mugikorrari begiratzean. Ezezagun batek deitzen badu, gainera, dardara egiten du eta ahots batek esaten dizu belarrira.</li>
+        </ul>
+        <a class="boton boton-suave" href="guias/llamadas-falsas.html">{{i:book-open}} Dei faltsuak</a>
+      </div>
+      <div class="lado-movil"><div class="movil" aria-hidden="true"><div class="pantalla">
+        <div class="p-barra"><span>16:48</span><span>{{i:signal}}{{i:battery-full}}</span></div>
+        <div class="p-llamada">Sarrerako deia<div class="num">+225 07 12 34 56</div>Boli Kosta<br><span class="etq">{{i:triangle-alert}} Atzerritik</span></div>
+        <div class="p-noti">{{i:phone-off}} Komertziala blokeatuta · 400 123 456</div>
+      </div></div></div>
+    </article>
+
+    <article class="panel" role="tabpanel" id="p-apps" aria-labelledby="t-apps" hidden>
+      <div>
+        <div class="icono-grande">{{i:layout-grid}}</div>
+        <h3>Aplikazio arriskutsuak, kanpora</h3>
+        <p><strong>Nire aplikazioen azterketa</strong> atalak aplikazio arriskutsuez ohartarazten dizu: garbitzaile faltsuak, tranpadun PDF irakurgailuak edo behar ez dituzten baimenak eskatzen dituzten aplikazioak.</p>
+        <ul class="lista-ok">
+          <li>{{i:check}} Zure aplikazio guztiak berrikusten ditu eta arriskutsuez ohartarazten du, kentzeko botoi batekin.</li>
+          <li>{{i:check}} Alarma jotzen du urruneko kontroleko aplikazio bat instalarazten badizute edo baimen bereziak emanarazten badizkiote.</li>
+          <li>{{i:check}} Soberan dauden baimenak erakusten dizkizu: linterna batek ez du zure mikrofonoa behar.</li>
+          <li>{{i:check}} Gaurtik aurrera instalatzen dituzun aplikazio berriak ere zaintzen ditu.</li>
+        </ul>
+        <a class="boton boton-suave" href="guias/apps-peligrosas.html">{{i:book-open}} Aplikazio faltsuak eta urruneko kontrola</a>
+      </div>
+      <div class="lado-movil"><div class="movil" aria-hidden="true"><div class="pantalla">
+        <div class="p-barra"><span>11:20</span><span>{{i:signal}}{{i:battery-full}}</span></div>
+        <div class="p-alerta"><b>{{i:octagon-alert}} HAU INSTALATZEKO ESKATU DIZUTE?</b>Aplikazio honekin zure pantaila ikus dezakete eta zure bankua erabil dezakete. Norbaitek telefonoz eskatu badizu, iruzurra da.
+          <div class="p-botones"><span>KENDU APLIKAZIOA</span><span>NIK INSTALATU DUT</span></div>
+        </div>
+      </div></div></div>
+    </article>
+
+    <article class="panel" role="tabpanel" id="p-cuentas" aria-labelledby="t-cuentas" hidden>
+      <div>
+        <div class="icono-grande">{{i:key-round}}</div>
+        <h3>Zure pasahitzak, gordeta eta gogoratuta</h3>
+        <p>Ahaztu paper batean idazteaz. <strong>Nire koaderno zifratua</strong> atalak zure mugikorra prest uzten du erregistratzen zaren bakoitzean pasahitz seguru bat sortzeko, gordetzeko eta hurrengoan berez betetzeko. Zure hatz-markarekin irekitzen da.</p>
+        <ul class="lista-ok">
+          <li>{{i:check}} Ez duzu pasahitzik gogoratu behar: zure mugikorrean zifratuta gordetzen dira.</li>
+          <li>{{i:check}} Ohartarazi egiten dizu pasahitzen bat filtratu bada.</li>
+          <li>{{i:check}} <strong>Nire kontuen babesa</strong> atalak gidatu egiten zaitu, eta ozen irakurtzen dizu, WhatsAppen, Googlen eta beste batzuetan bi urratseko egiaztapena aktibatzeko.</li>
+        </ul>
+        <a class="boton boton-suave" href="guias/contrasenas.html">{{i:book-open}} Pasahitzak, erraz</a>
+      </div>
+      <div class="lado-movil"><div class="movil" aria-hidden="true"><div class="pantalla">
+        <div class="p-barra"><span>19:02</span><span>{{i:signal}}{{i:battery-full}}</span></div>
+        <div class="p-tit">Nire kontuen babesa</div>
+        <div class="p-caja p-fila">{{i:circle-check}}<div><b>WhatsApp</b><small>Bi urratsak aktibatuta</small></div></div>
+        <div class="p-caja p-fila">{{i:circle-check}}<div><b>Google</b><small>Bi urratsak aktibatuta</small></div></div>
+        <div class="p-caja p-fila">{{i:info}}<div><b>Facebook</b><small>Nola egin erakutsiko dizut, urratsez urrats</small></div></div>
+        <div class="p-boton">{{i:volume-2}} Irakurri ozen</div>
+      </div></div></div>
+    </article>
+
+    <h3 class="titulo-extras">Eta gainera…</h3>
+    <div class="extras">
+      <div class="extra"><span class="chip-ico">{{i:user-search}}</span><div><h3>Nire datuak zaindu</h3><p>Zure posta datu-filtrazioetan agertzen den egiaztatzen du, dark weban saltzen direnetan ere bai, eta zer egin esaten dizu.</p></div></div>
+      <div class="extra"><span class="chip-ico">{{i:heart-pulse}}</span><div><h3>Mugikorra berrikusi</h3><p>Blokeoa, eguneratzeak, tokia… arazo bakoitza konpontzeko botoiarekin.</p></div></div>
+      <div class="extra"><span class="chip-ico">{{i:bell-ring}}</span><div><h3>Segurtasun-abisuak</h3><p>Orain Espainian dabiltzan iruzurrak, ustekabean har ez zaitzaten.</p></div></div>
+      <div class="extra"><span class="chip-ico">{{i:users}}</span><div><h3>Konfiantzazko pertsona</h3><p>Galdetu zure familiari WhatsApp bidez ukitu batez, mezua idatzita duela.</p></div></div>
+      <div class="extra"><span class="chip-ico">{{i:life-buoy}}</span><div><h3>SOS 017 botoia</h3><p>Beti agerian: INCIBEren doako laguntza ukitu batez.</p></div></div>
+      <div class="extra"><span class="chip-ico">{{i:volume-2}}</span><div><h3>Ikusteko eta entzuteko erraza</h3><p>Azalpen bakoitza ozen entzun daiteke. Eta nahiago baduzu, letra handia eta kontraste handia.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="franja-oscura" id="como-funciona">
+  <div class="contenedor">
+    <h2>Iruzurgileek <span class="rojo">biktima errazak</span> bilatzen dituzte. TuEscudorekin, <span class="verde">ez zara bat</span>.</h2>
+    <p>Ez duzu teknologiaz ezer jakin behar: TuEscudok isilean lan egiten du, eta jakin behar duzun zerbait dagoenean bakarrik agertzen da.</p>
+    <h3 class="subtitulo">Babestu 3 urratsetan</h3>
+    <ol class="pasos">
+      <li><h3>Instalatu TuEscudo</h3><p>Doakoa da. Ez du konturik, izenik ez posta elektronikorik eskatzen.</p></li>
+      <li><h3>Jarraitu urratsei</h3><p>Baimenak banan-banan eskatzen dizkizu eta bakoitza zertarako den azaltzen dizu.</p></li>
+      <li><h3>Ahaztu zaitez</h3><p>Hortik aurrera berez lan egiten du, etxean, kalean eta edozein wifitan.</p></li>
+    </ol>
+    <h3 class="subtitulo">Zauden lekura egokitzen da</h3>
+    <div class="niveles">
+      <div class="nivel"><span class="chip-ico">{{i:house}}</span><div><b>Etxean</b><span>Ezkutu arina: iragarki engainagarririk eta iruzur-webgunerik gabe.</span></div></div>
+      <div class="nivel"><span class="chip-ico">{{i:signal}}</span><div><b>Datu mugikorrekin</b><span>Babes bera kalean.</span></div></div>
+      <div class="nivel"><span class="chip-ico">{{i:coffee}}</span><div><b>Wifi publiko batean</b><span>Konexio zifratu automatikoa.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion seccion-suave" id="informate">
+  <div class="contenedor">
+    <div class="cabeza">
+      <div>
+        <div class="antetitulo">{{i:newspaper}} Informatu</div>
+        <h2>Orain dabiltzan iruzurrak</h2>
+      </div>
+      <div class="selector" role="tablist" aria-label="Abisuak edo gidak" data-pestanas>
+        <button class="pestana" role="tab" aria-selected="true" aria-controls="c-avisos" id="t-avisos">{{i:bell-ring}} Abisuak eta albisteak</button>
+        <button class="pestana" role="tab" aria-selected="false" aria-controls="c-guias" id="t-guias" tabindex="-1">{{i:book-open}} Gidak</button>
+      </div>
+    </div>
+    <div class="carrusel" id="c-avisos" role="tabpanel" aria-labelledby="t-avisos" tabindex="0">{{AVISOS}}</div>
+    <div class="carrusel" id="c-guias" role="tabpanel" aria-labelledby="t-guias" tabindex="0" hidden>{{GUIAS}}</div>
+    <div class="pie-carrusel">
+      <div class="flechas"><button class="flecha" type="button" data-carrusel="-1" aria-label="Aurrekoak">{{i:chevron-left}}</button><button class="flecha" type="button" data-carrusel="1" aria-label="Hurrengoak">{{i:chevron-right}}</button></div>
+      <div class="acciones" style="margin:0">
+        <a class="boton boton-secundario" href="avisos.html">{{i:bell-ring}} Abisu guztiak</a>
+        <a class="boton boton-secundario" href="guias/index.html">{{i:book-open}} Gida guztiak</a>
+        <a class="boton boton-principal" href="descargas/guia-tuescudo.pdf" download>{{i:printer}} Gida PDFan</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="familias">
+  <div class="contenedor duo">
+    <div class="bloque">
+      <div class="antetitulo">{{i:hand-heart}} Familientzat</div>
+      <h2>Zure familiako norbaiti instalatuko diozu?</h2>
+      <p>Hamar minutu elkarrekin, eta betiko babestuta geratzen da.</p>
+      <ol class="lista-num">
+        <li><div><b>Instalatu elkarrekin.</b> Dena pantailan eta ozen azalduta dago.</div></li>
+        <li><div><b>Jarri zeure burua konfiantzazko pertsona gisa.</b> Zerbait arraroa iruditzen zaionean, botoi batek WhatsApp irekiko dio zuri galdetzeko.</div></li>
+        <li><div><b>Egin proba bat.</b> Eskaneatu QR bat edo partekatu mezu bat nola ohartarazten duen ikusteko.</div></li>
+      </ol>
+      <a class="boton boton-suave" href="descargas/guia-tuescudo.pdf" download>{{i:printer}} Utzi gida inprimatuta</a>
+    </div>
+    <div class="bloque" id="privacidad">
+      <div class="antetitulo">{{i:lock}} Zure intimitatea</div>
+      <h2>TuEscudok egiten ez duena</h2>
+      <p>Segurtasun-aplikazio batek izan behar du errespetatzen zaituen lehena.</p>
+      <ul class="lista-escudo">
+        <li>{{i:user-round-x}} Ez dizu konturik, izenik ez posta elektronikorik eskatzen.</li>
+        <li>{{i:mail}} Ez du zure mezuen testua mugikorretik kanpora bidaltzen.</li>
+        <li>{{i:eye-off}} Ez du bisitatzen dituzun webguneen historialik gordetzen.</li>
+        <li>{{i:ban}} Ez du iragarkirik, eta ez ditu zure datuak saltzen.</li>
+      </ul>
+      <a class="boton boton-suave" href="privacidad.html">{{i:shield-check}} Pribatutasun-politika</a>
+    </div>
+  </div>
+</section>
+
+<section class="seccion seccion-suave preguntas" id="preguntas">
+  <div class="contenedor">
+    <div class="titulo-centro"><h2>Ohiko galderak</h2></div>
+    <div class="preguntas-rejilla">
+      <details><summary>Benetan doakoa da? {{i:chevron-down}}</summary><div><p>Bai. Ez du iragarkirik, ez barneko erosketarik, ez harpidetzarik.</p></div></details>
+      <details><summary>Nire mugikorrean dabil? {{i:chevron-down}}</summary><div><p>Android mugikorretan, 8. bertsiotik aurrera: Samsung, Xiaomi, Oppo, Motorola eta beste batzuk. Oraingoz ez dago iPhonerako bertsiorik.</p></div></details>
+      <details><summary>Zein hizkuntzatan dago? {{i:chevron-down}}</summary><div><p>Gaztelaniaz, katalanez, euskaraz eta galegoz. Aplikazioak zure mugikorraren hizkuntza erabiltzen du, eta bere ezarpenetan alda dezakezu.</p></div></details>
+      <details><summary>Bateria asko gastatzen du edo abiadura kentzen du? {{i:chevron-down}}</summary><div><p>Ez. Etxean eta datuekin webguneen izenak bakarrik berrikusten ditu, ez deskargatzen duzuna. Konexio zifratua wifi publikoetan bakarrik pizten da.</p></div></details>
+      <details><summary>Egunero zerbait egin behar dut? {{i:chevron-down}}</summary><div><p>Ez. Berez lan egiten du, eta jakin behar duzun zerbait dagoenean bakarrik ohartarazten dizu.</p></div></details>
+      <details><summary>Antibirusaren ordez dago? {{i:chevron-down}}</summary><div><p>Iruzur gehien eragiten dituenean jartzen du arreta: mezuak, estekak, QRak, wifiak, deiak eta aplikazioak. Biak izan ditzakezu.</p></div></details>
+      <details><summary>Iruzurra egin didatela uste dut, zer egin? {{i:chevron-down}}</summary><div><p>Deitu <a href="tel:017">017</a>ra, eta zure bankura ordainketa-daturik eman baduzu. Urrats guztiak <a href="guias/me-han-estafado.html">gida honetan</a> dituzu.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="descargar">
+  <div class="contenedor">
+    <div class="final-banda">
+      <div><h2>Aktibatu orain zure ezkutua</h2><p>Zu zeurera. TuEscudok babesten zaitu.</p></div>
+      <div><a class="boton boton-claro" href="#descargar" aria-disabled="true">{{i:download}} Laster Google Playn</a><span class="nota-boton">Azken probak amaitzen ari gara.</span></div>
+    </div>
+  </div>
+</section>

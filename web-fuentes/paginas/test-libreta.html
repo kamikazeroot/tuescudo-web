@@ -1,0 +1,105 @@
+<section class="seccion">
+  <div class="contenedor texto-largo">
+    <div class="antetitulo">Zona de aprendizaje · Práctica</div>
+    <h1>Mi libreta cifrada</h1>
+    <p>Dos formularios de mentira para probar que TuEscudo guarda y rellena las contraseñas solo. Usa un correo inventado: <strong>nada de lo que escribas sale de este navegador</strong>, y la contraseña no se guarda en ningún sitio (solo una huella para comprobar que coincide).</p>
+
+    <div class="ejemplo">
+      <strong>Antes de empezar</strong>
+      En TuEscudo, entra en <em>Mi libreta cifrada</em> y sigue los pasos de «Activa el relleno automático».
+    </div>
+
+    <h2>1. Crea una cuenta</h2>
+    <p>Toca el correo: TuEscudo te propone el tuyo. En la contraseña, te ofrece inventar una segura. Al pulsar «Crear cuenta», TuEscudo te pregunta si quieres guardarla en tu libreta.</p>
+    <form id="registro" class="formulario-prueba" autocomplete="on" novalidate>
+      <label for="reg-correo">Correo</label>
+      <input id="reg-correo" name="email" type="email" autocomplete="username" inputmode="email" required>
+      <label for="reg-clave">Contraseña nueva</label>
+      <input id="reg-clave" name="new-password" type="password" autocomplete="new-password" required>
+      <button class="boton boton-principal" type="submit">Crear cuenta</button>
+      <p class="resultado" role="status" aria-live="polite"></p>
+    </form>
+
+    <h2>2. Entra con tu cuenta</h2>
+    <p>Toca el correo: TuEscudo te ofrece la cuenta guardada y, con tu huella o tu PIN, rellena el correo y la contraseña. Pulsa «Entrar» y la página te dice si la contraseña es la buena.</p>
+    <form id="entrar" class="formulario-prueba" autocomplete="on" novalidate>
+      <label for="ent-correo">Correo</label>
+      <input id="ent-correo" name="email" type="email" autocomplete="username" inputmode="email" required>
+      <label for="ent-clave">Contraseña</label>
+      <input id="ent-clave" name="password" type="password" autocomplete="current-password" required>
+      <button class="boton boton-principal" type="submit">Entrar</button>
+      <p class="resultado" role="status" aria-live="polite"></p>
+    </form>
+
+    <p><button class="boton boton-secundario" type="button" id="borrar">Borrar la cuenta de prueba de este navegador</button></p>
+    <p><a href="index.html">← Volver a la zona de aprendizaje</a></p>
+  </div>
+</section>
+
+<style>
+  .formulario-prueba { display: grid; gap: 8px; max-width: 420px; margin: 12px 0 28px; padding: 20px; border-radius: 16px; background: var(--fondo-suave, #f3f6fb); }
+  .formulario-prueba label { font-weight: 600; }
+  .formulario-prueba input { font-size: 1.1rem; padding: 12px; border-radius: 10px; border: 1px solid #9fb0c8; }
+  .formulario-prueba button { margin-top: 8px; }
+  .formulario-prueba .resultado { margin: 4px 0 0; font-weight: 600; min-height: 1.4em; }
+  .formulario-prueba.hecho input, .formulario-prueba.hecho label, .formulario-prueba.hecho button { display: none; }
+</style>
+
+<script>
+(() => {
+  // La cuenta de prueba se guarda solo en este navegador, y de la contraseña solo una huella (SHA-256).
+  const CLAVE = "tuescudo-cuenta-prueba";
+  const huella = async (texto) => {
+    const datos = new TextEncoder().encode(texto);
+    const r = await crypto.subtle.digest("SHA-256", datos);
+    return Array.from(new Uint8Array(r), (b) => b.toString(16).padStart(2, "0")).join("");
+  };
+  const leer = () => { try { return JSON.parse(localStorage.getItem(CLAVE)); } catch { return null; } };
+  const guardar = (c) => { try { localStorage.setItem(CLAVE, JSON.stringify(c)); } catch {} };
+
+  const registro = document.getElementById("registro");
+  registro.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const correo = registro.elements["email"].value.trim();
+    const clave = registro.elements["new-password"].value;
+    const salida = registro.querySelector(".resultado");
+    if (!correo.includes("@") || clave.length < 4) {
+      salida.textContent = "Escribe un correo y una contraseña.";
+      return;
+    }
+    guardar({ correo: correo.toLowerCase(), huella: await huella(clave) });
+    // El formulario «desaparece», como en una web de verdad: así el móvil sabe que se ha enviado
+    // y TuEscudo pregunta si guardar la contraseña.
+    registro.classList.add("hecho");
+    salida.textContent = "✅ Cuenta creada para " + correo + ". Ahora prueba a entrar abajo.";
+    history.pushState({}, "", "#cuenta-creada");
+  });
+
+  const entrar = document.getElementById("entrar");
+  entrar.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const correo = entrar.elements["email"].value.trim().toLowerCase();
+    const clave = entrar.elements["password"].value;
+    const salida = entrar.querySelector(".resultado");
+    const cuenta = leer();
+    if (!cuenta) {
+      salida.textContent = "Primero crea una cuenta arriba.";
+    } else if (cuenta.correo !== correo) {
+      salida.textContent = "❌ Ese correo no es el de la cuenta creada.";
+    } else if (cuenta.huella !== await huella(clave)) {
+      salida.textContent = "❌ La contraseña no coincide.";
+    } else {
+      salida.textContent = "✅ ¡Dentro! TuEscudo ha rellenado bien la contraseña.";
+    }
+  });
+
+  document.getElementById("borrar").addEventListener("click", () => {
+    try { localStorage.removeItem(CLAVE); } catch {}
+    registro.reset();
+    entrar.reset();
+    registro.classList.remove("hecho");
+    registro.querySelector(".resultado").textContent = "";
+    entrar.querySelector(".resultado").textContent = "Cuenta de prueba borrada.";
+  });
+})();
+</script>

@@ -1,0 +1,47 @@
+# Publica la web de TuEscudo en GitHub Pages (tuescudo.es).
+# - Al subir cambios: publica la carpeta web/ tal cual.
+# - Cada 6 horas (y a mano): descarga los avisos (INCIBE y Maldita.es), regenera la web, guarda los cambios y la publica.
+name: Publicar la web
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "15 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Avisos nuevos (solo en las actualizaciones automáticas)
+        if: github.event_name != 'push'
+        run: |
+          pip install qrcode
+          python web-fuentes/avisos.py
+          python web-fuentes/construir_web.py
+          git config user.name "TuEscudo (avisos)"
+          git config user.email "actions@users.noreply.github.com"
+          git add web web-fuentes/datos
+          git diff --cached --quiet || (git commit -m "Avisos actualizados" && git push)
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+  publicar:
+    needs: construir
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - id: despliegue
+        uses: actions/deploy-pages@v4

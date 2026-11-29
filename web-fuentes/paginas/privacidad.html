@@ -1,0 +1,82 @@
+<section class="seccion">
+  <div class="contenedor texto-largo">
+    <div class="antetitulo">Política de privacidad</div>
+    <h1>Tu intimidad, explicada con claridad</h1>
+    <p>Última actualización: 28 de noviembre de 2026.</p>
+
+    <div class="ejemplo" style="margin-bottom:24px">
+      <strong>En resumen</strong>
+      TuEscudo funciona casi todo dentro de tu móvil. No te pide cuenta, ni nombre, ni correo para funcionar, no tiene anuncios y no vende datos. Cuando necesita preguntar algo fuera del móvil (por ejemplo, si una web es peligrosa), envía solo lo imprescindible y nunca el texto de tus mensajes.
+    </div>
+
+    <h2>1. Quién es el responsable</h2>
+    <p>TuEscudo es un proyecto gratuito y sin ánimo de lucro. Responsable del tratamiento: Jens Campoy. Para cualquier duda sobre tus datos, o para ejercer tus derechos, escribe a <a href="mailto:info@tuescudo.es">info@tuescudo.es</a>. Te responderemos en un plazo máximo de un mes.</p>
+
+    <h2>2. Lo que se queda en tu móvil</h2>
+    <p>Estos datos se tratan solo dentro de tu teléfono y no salen de él:</p>
+    <ul>
+      <li><strong>Avisos de tus mensajes y correos</strong>: TuEscudo lee el aviso que muestra el móvil para buscar enlaces de estafa. El texto no se envía a ningún sitio.</li>
+      <li><strong>Lista de apps instaladas y sus permisos</strong>, para avisarte de las peligrosas.</li>
+      <li><strong>Llamadas entrantes</strong> de números que no están en tus contactos, para bloquear las comerciales o de pago. TuEscudo no lee tus contactos ni guarda un registro de llamadas.</li>
+      <li><strong>Nombre de la wifi</strong> a la que te conectas, para saber si es pública o si imita a una de confianza. Android solo deja ver ese nombre a las apps con permiso de ubicación; TuEscudo no usa, guarda ni envía tu ubicación.</li>
+      <li><strong>Mensajes que tú decides revisar</strong> y su resultado, en la bandeja de revisados. Se borran solos pasado el tiempo que elijas.</li>
+      <li><strong>Webs peligrosas que el escudo ha bloqueado</strong>, para que puedas consultarlas o permitir alguna.</li>
+      <li><strong>Persona de confianza</strong> que eliges (nombre y teléfono), para abrir WhatsApp con un mensaje escrito cuando tú lo pidas.</li>
+    </ul>
+
+    <h2>3. Lo que sale del móvil, y por qué</h2>
+    <div class="envoltura-tabla">
+    <table class="tabla">
+      <thead><tr><th>Para qué</th><th>Qué se envía</th><th>A quién</th></tr></thead>
+      <tbody>
+        <tr><td>Saber si una web es peligrosa (mensajes y QR)</td><td>Solo el nombre de la web (por ejemplo, <code>correos-entrega.example</code>), nunca el mensaje</td><td>Cloudflare (servicio de seguridad DNS), Control D y el registro público de dominios RDAP</td></tr>
+        <tr><td>Avisos compartidos entre usuarios (se pueden quitar en Ajustes)</td><td>Cuando un mensaje es una estafa: la web del enlace y un código sacado del texto, del que no se puede volver a leer el mensaje. Nunca el mensaje, quién lo envía ni tus datos. Va con un identificador aleatorio de la app, para contar cada móvil una sola vez</td><td>El servidor de TuEscudo</td></tr>
+        <tr><td>Escudo contra webs peligrosas y anuncios engañosos</td><td>Los nombres de las webs que abren las apps, cifrados</td><td>El servidor de TuEscudo y, si no responde, AdGuard DNS</td></tr>
+        <tr><td>Conexión cifrada en wifis públicas (VPN)</td><td>Tu tráfico de internet, cifrado, mientras estás en esa wifi</td><td>El servidor de TuEscudo</td></tr>
+        <tr><td>Avisarte si tu correo aparece en una filtración</td><td>La dirección de correo que tú escribes en «Vigilar mis datos»</td><td>XposedOrNot</td></tr>
+        <tr><td>Comprobar si una contraseña se ha filtrado</td><td>Solo los 5 primeros caracteres de una huella de la contraseña: la contraseña nunca sale del móvil</td><td>Have I Been Pwned (Pwned Passwords)</td></tr>
+        <tr><td>Avisos de estafas que circulan</td><td>Nada personal: la app descarga la lista</td><td>INCIBE, Maldita.es y ransomware.live</td></tr>
+        <tr><td>Listas de webs de estafa actualizadas</td><td>Nada personal: la app descarga la lista</td><td>GitHub (alojamiento de la lista de TuEscudo)</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h2>4. El servidor de TuEscudo</h2>
+    <p>El servidor está en un centro de datos de Oracle Cloud en Madrid (Unión Europea). Hace dos cosas: el escudo de nombres de webs y la conexión cifrada de las wifis públicas.</p>
+    <ul>
+      <li><strong>No guarda el historial de webs</strong> que visitas: el registro de consultas está desactivado y las direcciones IP se anonimizan en las estadísticas, que solo son totales.</li>
+      <li>Para la conexión cifrada, al darse de alta el móvil envía una <strong>llave pública</strong> creada en el propio móvil. El servidor guarda esa llave, la dirección interna que le asigna y la hora de la última conexión, para que funcione. No sabe quién eres.</li>
+      <li>Para que el servicio siga siendo gratuito, el servidor solo cuenta el <strong>tráfico total del mes</strong>, sin separar por personas ni por webs.</li>
+  <li><strong>Avisos compartidos</strong>: guarda la web o el código del mensaje y un resumen del identificador de la app, que no se puede relacionar con nadie. Cuando varios móviles avisan de lo mismo, se bloquea para todos. Se borra a los 15 días y la IP no se guarda.</li>
+    </ul>
+
+    <h2>5. Base legal</h2>
+    <p>Tratamos estos datos porque son necesarios para darte el servicio que pides al instalar y usar la app (artículo 6.1.b del Reglamento General de Protección de Datos). Los permisos del móvil los das tú y puedes quitarlos cuando quieras desde los ajustes del teléfono. Los avisos compartidos se basan en el interés legítimo de proteger a todos los usuarios de las estafas (artículo 6.1.f); puedes quitarlos cuando quieras en Ajustes → Mensajes que reviso.</p>
+
+    <h2>6. Cuánto tiempo</h2>
+    <ul>
+      <li>Datos del móvil: hasta que los borras o desinstalas la app.</li>
+      <li>Alta en la conexión cifrada: mientras uses la app. Se borra sola a los 90 días sin conectarse.</li>
+      <li>Consultas al escudo: no se guardan.</li>
+  <li>Avisos compartidos: 15 días.</li>
+    </ul>
+
+    <h2>7. Tus derechos, en sencillo</h2>
+    <p>TuEscudo apenas guarda nada tuyo, pero la ley te da derechos sobre lo poco que trata, y así puedes usarlos:</p>
+    <ul>
+      <li><strong>Lo que está en tu móvil</strong> (avisos, webs bloqueadas, tu persona de confianza…) es solo tuyo: lo borras desinstalando la app o borrando sus datos en los ajustes del móvil.</li>
+      <li><strong>Lo que está en el servidor</strong> es solo la llave de la conexión cifrada, sin tu nombre ni nada que te identifique, y se borra sola a los 90 días sin usarse. Si quieres que la borremos antes, escríbenos.</li>
+      <li><strong>El correo que vigilas</strong> en «Vigilar mis datos» solo se envía a XposedOrNot para comprobar filtraciones; nosotros no lo guardamos.</li>
+    </ul>
+    <p>Para cualquier pregunta, o para pedir que veamos, corrijamos o borremos algo, escribe a <a href="mailto:info@tuescudo.es">info@tuescudo.es</a>. Si crees que no hemos respetado tus derechos, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es">aepd.es</a>).</p>
+
+    <h2>8. Menores</h2>
+    <p>TuEscudo está pensada para personas adultas y no recoge datos de menores a sabiendas.</p>
+
+    <h2>9. Esta web</h2>
+    <p>Esta web no usa cookies, ni analítica, ni rastreadores, ni carga nada de terceros. No guarda nada en tu navegador.</p>
+
+    <h2>10. Cambios</h2>
+    <p>Si cambiamos esta política, lo diremos aquí con la fecha de actualización y, si el cambio es importante, también en la app.</p>
+  </div>
+</section>
