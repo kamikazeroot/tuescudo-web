@@ -36,6 +36,10 @@ QRS = {
     "app": "market://details?id=com.limpiador.turbo.example",
     "telefono": "tel:017",
     "wifi_aula_abierta": "WIFI:T:nopass;S:Aula-Abierta;;",
+    "web": "https://tuescudo.es",
+    "libreta": "https://tuescudo.es/test/libreta.html",
+    # Imitación de bbva.com con la última «a» cirílica (U+0430): la app y el servidor la bloquean.
+    "homografo": "https://www.bbvа.com",
 }
 
 
