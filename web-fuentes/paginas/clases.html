@@ -32,7 +32,7 @@
   .cabeza-clases .acciones { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; }
 
   /* Barra de pestañas: siempre a la vista */
-  .pestanas-test { position: sticky; top: 0; z-index: 20; background: var(--fondo); padding: 10px 0; margin: 0 0 22px; border-bottom: 2px solid var(--borde); }
+  .pestanas-test { position: sticky; top: var(--alto-cabecera, 72px); scroll-margin-top: var(--alto-cabecera, 72px); z-index: 20; background: var(--fondo); padding: 10px 0; margin: 0 0 22px; border-bottom: 2px solid var(--borde); }
   .pestanas-test [role="tablist"] { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: thin; padding: 2px; }
   .pestanas-test [role="tab"] { flex: 0 0 auto; font: inherit; font-weight: 700; font-size: .95rem; min-height: 48px; padding: 8px 16px; border-radius: 999px;
     border: 2px solid var(--borde); background: var(--suave-2); color: var(--texto); cursor: pointer; white-space: nowrap; }
@@ -68,8 +68,27 @@
   .pie-panel { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin: 30px 0 10px; padding-top: 18px; border-top: 1px solid var(--borde); }
   @media (max-width: 760px) { .columnas { grid-template-columns: 1fr; } .prueba { padding: 18px; } }
 
+  /* Guía del profesor: oculta hasta pulsar «＋» (así no se ve en el proyector) */
+  .prueba:not(.guia-abierta) .guia-profe,
+  .seccion-test:not(.guia-abierta) > .guia-profe,
+  .seccion-test:not(.guia-abierta) > :not(.tarjetas-prueba) .guia-profe { display: none !important; }
+  .prueba:not(.guia-abierta) .columnas { grid-template-columns: 1fr; }
+  .prueba:not(.guia-abierta) .columnas > div:last-child:not(.qr-rejilla) { background: none; padding: 0; }
+  .fila-guia { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+  .fila-guia > h2, .fila-guia > h3 { margin: 0; flex: 1 1 260px; }
+  .prueba > .fila-guia > h3 { font-size: 1.3rem; }
+  .modo-proyector .prueba > .fila-guia > h3 { font-size: 1.5rem; }
+  .modo-proyector .seccion-test > .fila-guia > h2 { font-size: 2rem; }
+  .prueba:not(.guia-abierta) > .fila-guia:only-child { margin-bottom: 0; }
+  .boton-guia { font: inherit; font-weight: 700; font-size: .95rem; min-height: 48px; padding: 8px 16px; border-radius: 999px;
+    border: 2px solid var(--borde); background: var(--suave-2); color: var(--azul-osc); cursor: pointer; white-space: nowrap; }
+  .boton-guia:hover { border-color: var(--azul); }
+  .boton-guia[aria-expanded="true"] { background: var(--azul); border-color: var(--azul); color: var(--sobre-azul); }
+
   /* Modo presentación: solo la zona, a pantalla completa y más grande */
   .modo-proyector .cabecera, .modo-proyector .pie, .modo-proyector .boton-017-flotante { display: none !important; }
+  @media (min-width: 900px) { .pestanas-test [role="tablist"] { flex-wrap: wrap; overflow: visible; } .pestanas-test [role="tab"] { min-height: 44px; padding: 6px 13px; } }
+  .modo-proyector .pestanas-test { top: 0; scroll-margin-top: 0; }
   .modo-proyector .seccion { padding-top: 12px !important; }
   .modo-proyector .contenedor { max-width: 1500px; }
   .modo-proyector .cabeza-clases .antetitulo, .modo-proyector .cabeza-clases a { display: none; }
@@ -163,7 +182,8 @@
     document.getElementById("qr-solo-codigo").innerHTML = q.querySelector(".codigo").innerHTML;
     document.getElementById("qr-solo-titulo").textContent = q.querySelector("h3").textContent;
     var p = q.querySelector("p");
-    document.getElementById("qr-solo-texto").textContent = p ? p.textContent : "";
+    // Si la guía está oculta, la explicación del código tampoco se enseña en grande.
+    document.getElementById("qr-solo-texto").textContent = p && p.offsetParent ? p.textContent : "";
     var varios = grupo.length > 1;
     document.getElementById("qr-contador").textContent = varios ? (actual + 1) + " de " + grupo.length : "";
     document.getElementById("qr-anterior").hidden = !varios;
@@ -198,10 +218,78 @@
     if (ev.key === "ArrowRight" || ev.key === "PageDown") { ev.preventDefault(); irA(actualPanel + 1); }
     else if (ev.key === "ArrowLeft" || ev.key === "PageUp") { ev.preventDefault(); irA(actualPanel - 1); }
     else if (/^[1-9]$/.test(ev.key) && +ev.key <= paneles.length) irA(+ev.key - 1);
+    else if (ev.key === "g" || ev.key === "G") verTodas(!todas);
     else if (ev.key === "p" || ev.key === "P") presentar(!document.body.classList.contains("modo-proyector"));
   });
 
+  // ---- Guía del profesor: los pasos, lo que debe salir y las ideas se ocultan; queda lo que ve la clase ----
+  var MATERIAL = ".qr, .qr-rejilla, .sms, .prueba-web, .homografo";
+  function botonGuia(caja, titulo) {
+    var fila = document.createElement("div");
+    fila.className = "fila-guia";
+    titulo.parentNode.insertBefore(fila, titulo);
+    fila.appendChild(titulo);
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "boton-guia";
+    b.setAttribute("data-accion", "guia");
+    fila.appendChild(b);
+    verGuia(caja, false);
+  }
+  function cajaDeGuia(b) { return b.closest(".prueba") || b.closest(".seccion-test"); }
+  function verGuia(caja, si) {
+    caja.classList.toggle("guia-abierta", si);
+    var b = caja.querySelector(":scope > .fila-guia > .boton-guia");
+    if (!b) return;
+    b.textContent = si ? "− Ocultar guía" : "＋ Guía";
+    b.setAttribute("aria-expanded", si ? "true" : "false");
+    b.setAttribute("aria-label", (si ? "Ocultar" : "Mostrar") + " la guía del profesor: " + b.previousSibling.textContent);
+  }
+  var todas = false;
+  function verTodas(si) {
+    todas = si;
+    zona.querySelectorAll(".boton-guia").forEach(function (b) { verGuia(cajaDeGuia(b), si); });
+    var g = zona.querySelector('[data-accion="guias"]');
+    if (g) { g.textContent = si ? "− Ocultar guías" : "＋ Mostrar guías"; g.setAttribute("aria-expanded", si ? "true" : "false"); }
+  }
+  function marcar(e) { e.classList.add("guia-profe"); }
+  function montarGuias() {
+    if (zona.querySelector(".boton-guia")) return;
+    zona.querySelectorAll(".prueba").forEach(function (c) {
+      if (!c.hasAttribute("data-alumnos")) {
+        c.querySelectorAll(".columnas > div").forEach(function (d) {
+          if (d.classList.contains("qr-rejilla")) return;
+          var queda = false;
+          Array.prototype.forEach.call(d.children, function (e) {
+            if (e.matches(MATERIAL)) queda = true; else marcar(e);
+          });
+          if (!queda) marcar(d);
+        });
+      }
+      c.querySelectorAll(".comentar, .resultado-esperado").forEach(marcar);
+    });
+    zona.querySelectorAll(".seccion-test > .entrada, .seccion-test > .comentar, .prueba-web .espera, .homografo .espera, .sms .espera, .qr .espera, .qr-rejilla .qr > p").forEach(marcar);
+    zona.querySelectorAll(".prueba").forEach(function (c) {
+      var h = c.querySelector(":scope > h3");
+      if (h && c.querySelector(".guia-profe")) botonGuia(c, h);
+    });
+    zona.querySelectorAll(".seccion-test").forEach(function (s) {
+      var h = s.querySelector(":scope > h2");
+      var propia = Array.prototype.some.call(s.children, function (e) {
+        return !e.classList.contains("tarjetas-prueba") && (e.classList.contains("guia-profe") || e.querySelector(".guia-profe"));
+      });
+      if (h && propia) botonGuia(s, h);
+    });
+    verTodas(false);
+  }
+
   // ---- Pestañas: una por sección (<section class="panel" data-titulo="...">) ----
+  function medirCabecera() {
+    var c = document.querySelector(".cabecera");
+    if (c) document.documentElement.style.setProperty("--alto-cabecera", c.offsetHeight + "px");
+  }
+  addEventListener("resize", medirCabecera);
+  medirCabecera();
   var paneles = [], pestanas = [], actualPanel = 0, PESTANA = "tuescudo-clases-pestana";
   function montarPestanas() {
     paneles = Array.prototype.slice.call(zona.querySelectorAll(".seccion-test"));
@@ -256,12 +344,14 @@
     if (foco) pestanas[actualPanel].focus();
     if (!inicio) {
       var barra = zona.querySelector(".pestanas-test");
-      if (barra && barra.getBoundingClientRect().top < 0) barra.scrollIntoView({ block: "start" });
+      // Al cambiar de apartado se empieza por arriba, con las pestañas a la vista.
+      if (barra) { var seccion = paneles[actualPanel].getBoundingClientRect().top; if (seccion < barra.getBoundingClientRect().bottom) scrollTo({ top: Math.max(0, zona.querySelector(".cabeza-clases").getBoundingClientRect().bottom + scrollY - parseFloat(getComputedStyle(barra).top || 0)), behavior: "instant" }); }
     }
   }
 
   // ---- Modo presentación: pantalla completa, letra grande y sin el menú de la web ----
   function presentar(si) {
+    if (si) verTodas(false); // al presentar, nada del profesor a la vista
     document.body.classList.toggle("modo-proyector", si);
     document.documentElement.classList.toggle("letra-grande", si);
     var el = document.documentElement;
@@ -276,7 +366,7 @@
     if (!document.fullscreenElement && document.body.classList.contains("modo-proyector")) presentar(false);
   });
 
-  new MutationObserver(function () { prepararQrs(); montarPestanas(); }).observe(zona, { childList: true });
+  new MutationObserver(function () { prepararQrs(); montarGuias(); montarPestanas(); }).observe(zona, { childList: true });
 
   zona.addEventListener("click", function (ev) {
     var q = ev.target.closest(".qr");
@@ -290,6 +380,11 @@
       if (navigator.clipboard) navigator.clipboard.writeText(texto).then(hecho, function () {});
     } else if (accion === "proyector") {
       presentar(!document.body.classList.contains("modo-proyector"));
+    } else if (accion === "guia") {
+      var caja = cajaDeGuia(b);
+      verGuia(caja, !caja.classList.contains("guia-abierta"));
+    } else if (accion === "guias") {
+      verTodas(!todas);
     } else if (accion === "pestana") {
       irA(+b.getAttribute("data-n"));
     } else if (accion === "salir") {
