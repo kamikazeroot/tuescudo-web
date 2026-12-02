@@ -16,6 +16,7 @@ from html import escape
 from pathlib import Path
 
 import construir_clases
+import primeros_pasos
 import sitio
 from textos import IDIOMAS, T, fecha
 
@@ -123,6 +124,7 @@ def construir_idioma(lang, avisos, idiomas):
 
     # Portada
     cuerpo = pagina_fuente(lang, "portada.html").read_text(encoding="utf-8")
+    cuerpo = cuerpo.replace("{{ENLACE_PASOS}}", primeros_pasos.PASOS[lang]["enlace"])
     cuerpo = cuerpo.replace("{{GUIAS}}", "\n".join(tarjeta_guia(lang, g) for g in guias))
     cuerpo = cuerpo.replace("{{AVISOS}}", "\n".join(tarjeta_aviso(lang, a) for a in avisos) or f"<p>{t['av_vacio']}</p>")
     escribir(lang, "index.html", pag(t["portada_tit"], t["portada_desc"], ajustar_enlaces(cuerpo, lang, raiz), "index.html", raiz))
@@ -153,6 +155,7 @@ def construir_idioma(lang, avisos, idiomas):
       <p><a class="boton boton-principal" href="{raiz2}descargas/{t['pdf']}" download>{ico('printer')} {t['gi_pdf']}</a></p>
     </div>
     <div class="tarjetas">{"".join(tarjeta_guia(lang, g, "../") for g in guias)}</div>
+    <p style="text-align:center;margin-top:32px"><a class="boton boton-secundario" href="primeros-pasos.html">{ico('life-buoy')} {primeros_pasos.PASOS[lang]['titulo']}</a></p>
   </div>
 </section>"""
     escribir(lang, "guias/index.html", pag(f"{t['gi_titulo_pag']} · TuEscudo", t["gi_desc"], cuerpo, "guias/index.html", raiz2, "guias"))
@@ -189,6 +192,30 @@ def construir_idioma(lang, avisos, idiomas):
 </section>"""
         ruta = f"guias/{g['slug']}.html"
         escribir(lang, ruta, pag(f"{g['titulo']} · TuEscudo", g["resumen"], cuerpo, ruta, raiz2, "guias"))
+
+    # Primeros pasos: ayuda del asistente (no es una guía de estafas, no sale en las tarjetas)
+    pp = primeros_pasos.PASOS[lang]
+    pasos = "".join(f"""<h2 style="display:flex;align-items:center;gap:12px"><span class="chip-ico">{ico(icono)}</span><span>{n}. {escape(tit)}</span></h2>
+    <ul>
+      <li><strong>{pp['que']}:</strong> {escape(que)}</li>
+      <li><strong>{pp['por']}:</strong> {escape(por)}</li>
+      <li><strong>{pp['tranq']}:</strong> {escape(tranq)}</li>
+    </ul>""" for n, (icono, (tit, que, por, tranq)) in enumerate(zip(primeros_pasos.ICONOS, pp["pasos"]), 1))
+    cuerpo = f"""<section class="seccion">
+  <div class="contenedor guia">
+    <nav class="miga" aria-label="{t['g_estas']}"><a href="../index.html">{t['g_inicio']}</a> › <a href="index.html">{t['m_guias']}</a></nav>
+    <span class="chip">{ico('life-buoy')} {pp['chip']}</span>
+    <h1 style="margin-top:12px">{pp['titulo']}</h1>
+    <p class="entradilla">{pp['intro']}</p>
+    <p>{pp['nota']}</p>
+    {pasos}
+    <div class="caja-escudo">
+      <h2><svg aria-hidden="true" style="width:40px;height:40px"><use href="#escudo"/></svg>{pp['quitar_t']}</h2>
+      {lista(pp['quitar'])}
+    </div>
+  </div>
+</section>"""
+    escribir(lang, "guias/primeros-pasos.html", pag(f"{pp['titulo']} · TuEscudo".replace("TuEscudo · TuEscudo", "TuEscudo"), pp["desc"], cuerpo, "guias/primeros-pasos.html", raiz2, "guias"))
 
     # Privacidad
     cuerpo = pagina_fuente(lang, "privacidad.html").read_text(encoding="utf-8")

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="gl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primeiros pasos con TuEscudo</title>
+<meta name="description" content="Que tocar en cada paso ao instalar TuEscudo e para que serve cada permiso.">
+<meta name="theme-color" content="#1c2e4a">
+<link rel="icon" href="../../assets/escudo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/estilo.css?v=ac8d9992">
+<script src="../../assets/web.js?v=ac8d9992"></script>
+<link rel="alternate" hreflang="es" href="../../guias/primeros-pasos.html">
+<link rel="alternate" hreflang="ca" href="../../ca/guias/primeros-pasos.html">
+<link rel="alternate" hreflang="eu" href="../../eu/guias/primeros-pasos.html">
+<link rel="alternate" hreflang="gl" href="../../gl/guias/primeros-pasos.html">
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir ao contido</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="grad-escudo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b82f6"/><stop offset=".55" stop-color="#1f5fbf"/><stop offset="1" stop-color="#143f85"/>
+    </linearGradient>
+  </defs>
+  <symbol id="escudo" viewBox="0 0 64 64">
+    <rect x="23" y="3" width="36" height="55" rx="9" fill="none" stroke="currentColor" stroke-width="4.5"/>
+    <circle cx="41" cy="10" r="2.2" fill="currentColor"/>
+    <path class="logo-hueco" d="M24 16 5.5 22.5v13.2C5.5 48.4 13.6 56.9 24 61c10.4-4.1 18.5-12.6 18.5-25.3V22.5Z" fill="url(#grad-escudo)" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M24 21.2 10.5 26v9.7c0 9.6 5.8 16 13.5 19.4" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2" stroke-linecap="round"/>
+    <path d="m16 38.5 5.6 5.6L33 32.6" fill="none" stroke="#fff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="../../gl/index.html" aria-label="TuEscudo, inicio"><svg aria-hidden="true"><use href="#escudo"/></svg><span>Tu<b>Escudo</b></span></a>
+    <button class="boton-icono abrir-menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir o menú">☰</button>
+    <nav class="menu" id="menu" aria-label="Menú">
+      <a href="../../gl/index.html#que-hace">Que fai</a>
+      <a href="../../gl/index.html#como-funciona">Como funciona</a>
+      <a href="../../gl/guias/index.html" aria-current="page">Guías</a>
+      <a href="../../gl/avisos.html">Avisos</a>
+      <span class="idiomas" role="group" aria-label="Idioma"><a href="../../guias/primeros-pasos.html" hreflang="es" lang="es" title="Castellano"><svg viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#AA151B"/><rect y="4" width="24" height="8" fill="#F1BF00"/></svg>ES</a><a href="../../ca/guias/primeros-pasos.html" hreflang="ca" lang="ca" title="Català"><svg viewBox="0 0 24 18" preserveAspectRatio="none" aria-hidden="true"><rect width="24" height="18" fill="#FCDD09"/><rect y="2" width="24" height="2" fill="#DA121A"/><rect y="6" width="24" height="2" fill="#DA121A"/><rect y="10" width="24" height="2" fill="#DA121A"/><rect y="14" width="24" height="2" fill="#DA121A"/></svg>CA</a><a href="../../eu/guias/primeros-pasos.html" hreflang="eu" lang="eu" title="Euskara"><svg viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#D52B1E"/><path d="M0 0 24 16M24 0 0 16" stroke="#009B48" stroke-width="2.6"/><path d="M12 0v16M0 8h24" stroke="#fff" stroke-width="2.4"/></svg>EU</a><a href="../../gl/guias/primeros-pasos.html" hreflang="gl" lang="gl" title="Galego" aria-current="true"><svg viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#fff"/><path d="M0 0 24 16" stroke="#0099CC" stroke-width="3.6"/></svg>GL</a></span>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="seccion">
+  <div class="contenedor guia">
+    <nav class="miga" aria-label="Estás en"><a href="../index.html">Inicio</a> › <a href="index.html">Guías</a></nav>
+    <span class="chip"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><path d="m4.93 4.93 4.24 4.24" /><path d="m14.83 9.17 4.24-4.24" /><path d="m14.83 14.83 4.24 4.24" /><path d="m9.17 14.83-4.24 4.24" /><circle cx="12" cy="12" r="4" /></svg> Axuda</span>
+    <h1 style="margin-top:12px">Primeiros pasos con TuEscudo</h1>
+    <p class="entradilla">Ao abrir TuEscudo por primeira vez, a app lévate paso a paso. Aquí tes os mesmos pasos, por se os queres mirar con calma: que tocar, para que serve e que fai TuEscudo con cada permiso.</p>
+    <p>En cada paso podes tocar «Agora non» e volver cando queiras. Segundo a marca do teu móbil, poden cambiar un pouco as palabras e non saír todos os pasos.</p>
+    <h2 style="display:flex;align-items:center;gap:12px"><span class="chip-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9" /><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" /><path d="M4 2C2.8 3.7 2 5.7 2 8" /><path d="M22 8c0-2.3-.8-4.3-2-6" /></svg></span><span>1. Permiso para avisarte</span></h2>
+    <ul>
+      <li><strong>Que tocar:</strong> Toca o botón e despois «Permitir».</li>
+      <li><strong>Para que serve:</strong> Para que TuEscudo poida avisarte cando chega algo perigoso.</li>
+      <li><strong>Para a túa tranquilidade:</strong> Só te avisa cando hai algo que debes saber. Nunca envía publicidade.</li>
+    </ul><h2 style="display:flex;align-items:center;gap:12px"><span class="chip-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /><path d="M12 7v2" /><path d="M12 13h.01" /></svg></span><span>2. Revisar as túas mensaxes</span></h2>
+    <ul>
+      <li><strong>Que tocar:</strong> Toca o botón. Se sae unha lista, toca TuEscudo. Activa o interruptor, toca «Permitir» e volve coa frecha de atrás.</li>
+      <li><strong>Para que serve:</strong> Para revisar as ligazóns dos teus SMS, Gmail e Outlook en canto chegan.</li>
+      <li><strong>Para a túa tranquilidade:</strong> O texto das túas mensaxes non sae do móbil e non fan falta os teus contrasinais.</li>
+    </ul><h2 style="display:flex;align-items:center;gap:12px"><span class="chip-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg></span><span>3. Escudo de protección</span></h2>
+    <ul>
+      <li><strong>Que tocar:</strong> Toca o botón e, na xanela que sae, «Aceptar».</li>
+      <li><strong>Para que serve:</strong> Para bloquear webs de estafa e de virus en todas as túas apps, e cifrar a conexión nas wifis públicas. Android chámalle «VPN».</li>
+      <li><strong>Para a túa tranquilidade:</strong> Non garda un historial das webs que visitas.</li>
+    </ul><h2 style="display:flex;align-items:center;gap:12px"><span class="chip-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><path d="m4.9 4.9 14.2 14.2" /></svg></span><span>4. Bloquear webs perigosas</span></h2>
+    <ul>
+      <li><strong>Que tocar:</strong> Toca o botón. O enderezo xa vai copiado: en «DNS privado» escolle «Nome de host», toca o cadro, escolle TuEscudo (ou pega) e toca «Gardar».</li>
+      <li><strong>Para que serve:</strong> Unha protección máis: bloquea as webs de estafa e de virus en todo o móbil, con wifi e con datos.</li>
+      <li><strong>Para a túa tranquilidade:</strong> É un extra. Se che resulta complicado, podes deixalo: o escudo do paso anterior xa te protexe.</li>
+    </ul><h2 style="display:flex;align-items:center;gap:12px"><span class="chip-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /><path d="M2 12h20" /></svg></span><span>5. Revisar as ligazóns</span></h2>
+    <ul>
+      <li><strong>Que tocar:</strong> Toca o botón. Na xanela, marca TuEscudo e toca «Establecer como predeterminada».</li>
+      <li><strong>Para que serve:</strong> Para comprobar cada ligazón ao tocala, tamén as de WhatsApp, antes de que se abra.</li>
+      <li><strong>Para a túa tranquilidade:</strong> O teu navegador de sempre segue aí: as ligazóns seguras ábrense nel.</li>
+    </ul><h2 style="display:flex;align-items:center;gap:12px"><span class="chip-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M17 12v4a1 1 0 0 1-1 1h-4" /><path d="M17 3h2a2 2 0 0 1 2 2v2" /><path d="M17 8V7" /><path d="M21 17v2a2 2 0 0 1-2 2h-2" /><path d="M3 7V5a2 2 0 0 1 2-2h2" /><path d="M7 17h.01" /><path d="M7 21H5a2 2 0 0 1-2-2v-2" /><rect x="7" y="7" width="5" height="5" rx="1" /></svg></span><span>6. Escanear códigos QR</span></h2>
+    <ul>
+      <li><strong>Que tocar:</strong> Toca o botón e escolle «Mentres se usa a aplicación».</li>
+      <li><strong>Para que serve:</strong> Para dicirche se un código QR leva a unha web de estafa antes de abrila.</li>
+      <li><strong>Para a túa tranquilidade:</strong> A cámara só le o código: non fai fotos nin as garda.</li>
+    </ul><h2 style="display:flex;align-items:center;gap:12px"><span class="chip-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10.68 13.31a16 16 0 0 0 3.41 2.6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7 2 2 0 0 1 1.72 2v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.42 19.42 0 0 1-3.33-2.67m-2.67-3.34a19.79 19.79 0 0 1-3.07-8.63A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91" /><line x1="22" x2="2" y1="2" y2="22" /></svg></span><span>7. Filtro de chamadas</span></h2>
+    <ul>
+      <li><strong>Que tocar:</strong> Toca o botón. Na xanela, marca TuEscudo e toca «Establecer como predeterminada».</li>
+      <li><strong>Para que serve:</strong> Para frear as chamadas comerciais e avisarte das perigosas antes de que contestes.</li>
+      <li><strong>Para a túa tranquilidade:</strong> Non escoita nin grava as túas chamadas. Os teus contactos sempre soan.</li>
+    </ul><h2 style="display:flex;align-items:center;gap:12px"><span class="chip-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg></span><span>8. O teu correo</span></h2>
+    <ul>
+      <li><strong>Que tocar:</strong> Toca o botón e escólleo da lista, sen escribilo.</li>
+      <li><strong>Para que serve:</strong> Para encher os teus rexistros e avisarte se aparece nunha filtración de datos.</li>
+      <li><strong>Para a túa tranquilidade:</strong> TuEscudo non entra no teu correo nin che pide o seu contrasinal.</li>
+    </ul><h2 style="display:flex;align-items:center;gap:12px"><span class="chip-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /><circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></svg></span><span>9. A miña libreta de contrasinais</span></h2>
+    <ul>
+      <li><strong>Que tocar:</strong> Toca o botón e marca TuEscudo na lista. Se usas Chrome ou Brave, a app lévate tamén ao seu axuste.</li>
+      <li><strong>Para que serve:</strong> Para crear contrasinais seguros, gardalos e enchelos por ti ao entrar en webs e apps.</li>
+      <li><strong>Para a túa tranquilidade:</strong> Gárdanse cifrados no teu móbil e só se enchen coa túa pegada ou o teu PIN.</li>
+    </ul><h2 style="display:flex;align-items:center;gap:12px"><span class="chip-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 16h.01" /><path d="M12 8v4" /><path d="M15.312 2a2 2 0 0 1 1.414.586l4.688 4.688A2 2 0 0 1 22 8.688v6.624a2 2 0 0 1-.586 1.414l-4.688 4.688a2 2 0 0 1-1.414.586H8.688a2 2 0 0 1-1.414-.586l-4.688-4.688A2 2 0 0 1 2 15.312V8.688a2 2 0 0 1 .586-1.414l4.688-4.688A2 2 0 0 1 8.688 2z" /></svg></span><span>10. Avisos enriba da pantalla</span></h2>
+    <ul>
+      <li><strong>Que tocar:</strong> Toca o botón. Busca TuEscudo na lista, activa o interruptor e volve coa frecha de atrás.</li>
+      <li><strong>Para que serve:</strong> Para amosarche un aviso vermello grande enriba do que esteas a facer cando hai perigo.</li>
+      <li><strong>Para a túa tranquilidade:</strong> Só aparece cando hai un perigo de verdade.</li>
+    </ul><h2 style="display:flex;align-items:center;gap:12px"><span class="chip-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><rect width="16" height="10" x="2" y="7" rx="2" ry="2" /><line x1="22" x2="22" y1="11" y2="13" /><line x1="6" x2="6" y1="11" y2="13" /><line x1="10" x2="10" y1="11" y2="13" /><line x1="14" x2="14" y1="11" y2="13" /></svg></span><span>11. Que a protección non durma</span></h2>
+    <ul>
+      <li><strong>Que tocar:</strong> Toca o botón e escolle Batería → Sen restricións. Despois volve atrás.</li>
+      <li><strong>Para que serve:</strong> Para que o móbil non apague a protección para aforrar batería.</li>
+      <li><strong>Para a túa tranquilidade:</strong> Gasta moi pouco: só traballa cando chega algo que revisar.</li>
+    </ul><h2 style="display:flex;align-items:center;gap:12px"><span class="chip-ico"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><rect width="14" height="20" x="5" y="2" rx="2" ry="2" /><path d="M12 18h.01" /></svg></span><span>12. Inicio automático</span></h2>
+    <ul>
+      <li><strong>Que tocar:</strong> Toca o botón, busca TuEscudo e activa o seu interruptor.</li>
+      <li><strong>Para que serve:</strong> Para que a protección volva soa ao acender o móbil. Só sae nalgunhas marcas, como Xiaomi, Oppo ou Huawei.</li>
+      <li><strong>Para a túa tranquilidade:</strong> Se o teu móbil non o necesita, este paso nin aparece.</li>
+    </ul>
+    <div class="caja-escudo">
+      <h2><svg aria-hidden="true" style="width:40px;height:40px"><use href="#escudo"/></svg>E se quero quitar un permiso?</h2>
+      <ul><li>Case todos se quitan en <strong>Axustes → Aplicacións → TuEscudo</strong>.</li><li>O navegador e o filtro de chamadas, en <strong>Axustes → Aplicacións → Aplicacións predeterminadas</strong>.</li><li>«Bloquear webs perigosas», en <strong>Axustes → DNS privado → Automático</strong>. Faino tamén se o móbil queda sen internet ou a wifi dun hotel non te deixa entrar.</li><li>Se quitas algo sen querer, TuEscudo diche que falta e lévate a ese paso cun toque.</li></ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <div class="columnas">
+      <div>
+        <a class="marca" href="../../gl/index.html"><svg aria-hidden="true" style="width:44px;height:44px"><use href="#escudo"/></svg><span>Tu<b>Escudo</b></span></a>
+        <p style="margin-top:12px;font-size:1.2rem;font-weight:800;color:#fff">Ti ao teu. TuEscudo protéxete.</p>
+        <p>Seguridade no móbil, gratis e sen complicacións.</p>
+      </div>
+      <div>
+        <ul>
+          <li><a href="../../gl/index.html#que-hace">Que fai</a></li>
+          <li><a href="../../gl/guias/index.html">Guías para protexerte</a></li>
+          <li><a href="../../gl/guias/primeros-pasos.html">Primeiros pasos coa app</a></li>
+          <li><a href="../../descargas/guia-tuescudo-gl.pdf" download>Guía en PDF para imprimir</a></li>
+          <li><a href="../../gl/avisos.html">Avisos de estafas</a></li>
+          <li><a href="../../gl/privacidad.html">Privacidade</a></li>
+        </ul>
+      </div>
+      <div>
+        <p>Estafáronte ou tes dúbidas?</p>
+        <a class="ayuda-017" href="tel:017"><svg class="ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>Chama ao 017</a>
+        <p style="margin-top:8px;font-size:.9rem">Liña de axuda en ciberseguridade do INCIBE. Gratuíta e confidencial.</p>
+      </div>
+    </div>
+    <div class="legal">© 2026 TuEscudo · Sen anuncios · Esta web non usa cookies nin rastrexadores · Iconas: Lucide (licenza ISC)</div>
+  </div>
+</footer>
+</body>
+</html>

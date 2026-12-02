@@ -419,3 +419,6 @@ p { margin: 0 0 1em; }
 .idiomas a[aria-current="true"] { background: var(--azul-claro); color: var(--azul-osc); }
 .idiomas svg { width: 22px; height: 15px; border-radius: 3px; box-shadow: 0 0 0 1px rgba(15, 37, 71, .15); flex: none; }
 @media (max-width: 1100px) { .idiomas { margin: 8px 0 0; padding: 8px 0 0; border-left: 0; border-top: 1px solid var(--borde); flex-wrap: wrap; } .idiomas a { padding: 10px 12px; font-size: 1rem; } }
+
+/* Enlace a «Primeros pasos» sobre el fondo oscuro */
+.pasos li p a { display: block; margin-top: 8px; color: #fff; font-weight: 700; }

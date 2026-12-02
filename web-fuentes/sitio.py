@@ -21,6 +21,7 @@ def icono(nombre: str, clase: str = "ico") -> str:
     """Icono Lucide (licencia ISC) metido en la página, sin cargar nada de fuera."""
     return _svg(nombre).replace("<svg", f'<svg class="{clase}" aria-hidden="true" focusable="false"', 1)
 
+from primeros_pasos import PASOS
 from textos import CODIGO, HTML_LANG, IDIOMAS, NOMBRE_IDIOMA, T
 
 # Banderas pequeñas para el selector de idioma (24 × 16).
@@ -101,6 +102,7 @@ def pie(raiz: str, lang: str = "es") -> str:
         <ul>
           <li><a href="{base}index.html#que-hace">{t["m_que"]}</a></li>
           <li><a href="{base}guias/index.html">{t["pie_guias"]}</a></li>
+          <li><a href="{base}guias/primeros-pasos.html">{PASOS[lang]["pie"]}</a></li>
           <li><a href="{raiz}descargas/{t["pdf"]}" download>{t["pie_pdf"]}</a></li>
           <li><a href="{base}avisos.html">{t["pie_avisos"]}</a></li>
           <li><a href="{base}privacidad.html">{t["pie_priv"]}</a></li>

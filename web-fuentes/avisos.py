@@ -27,7 +27,7 @@ PROTECCION = [
     (r"whatsapp|vincular", "🔐", "Protección en mis cuentas te ayuda a activar la verificación en dos pasos de WhatsApp; y si llega un enlace, Analizar mensajes lo revisa."),
     (r"llamad|vishing", "📞", "Bloqueo de llamadas frena las comerciales y avisa de números ocultos y del extranjero."),
     (r"\bapps?\b|aplicaci[oó]n|instal|apk|malware|troyano", "📲", "Análisis de mis apps avisa de apps peligrosas y salta al instalar una de control remoto."),
-    (r"tienda|anuncio|compra", "🛡️", "El escudo quita los anuncios engañosos y bloquea las webs de estafa conocidas."),
+    (r"tienda|anuncio|compra", "🛡️", "El escudo bloquea las webs de estafa conocidas, también las que se esconden detrás de anuncios engañosos."),
     (r"sms|smishing|correo|email|mensaje|enlace|phishing|suplant|notificaci", "📩",
      "Analizar mensajes revisa los enlaces y el escudo bloquea las webs de estafa conocidas."),
     (r"contrase[nñ]a|filtraci|brecha", "🔎", "Vigilar mis datos te avisa si tu correo aparece en una filtración."),
