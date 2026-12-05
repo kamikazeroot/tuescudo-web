@@ -1,5 +1,16 @@
 [
  {
+  "titulo": "Black Friday y Cyber Monday: aprende a detectar ofertas fraudulentas",
+  "enlace": "https://www.incibe.es/ciudadania/blog/black-friday-y-cyber-monday-aprende-detectar-ofertas-fraudulentas",
+  "fecha": "2026-11-25",
+  "resumen": "El Black Friday, el Cyber Monday y el cada vez más popular Black Month, debido al adelanto y duración de los descuentos, se han convertido en algunas de las campañas comerciales más esperadas del año.",
+  "emoji": "🛡️",
+  "protege": "El escudo bloquea las webs de estafa conocidas, también las que se esconden detrás de anuncios engañosos.",
+  "clave": "tiendas",
+  "fuente": "Consejo del INCIBE",
+  "web": "incibe.es"
+ },
+ {
   "titulo": "Black Friday o \"black fraude\": cómo intentan robar tus datos personales y tu dinero con falsas ofertas y regalos gratis en 2026",
   "enlace": "https://maldita.es/timo/20261124/black-friday-ofertas-gratis-encuestas/",
   "fecha": "2026-11-24",
@@ -33,6 +44,17 @@
   "web": "maldita.es"
  },
  {
+  "titulo": "Compras online: claves para comprar con seguridad",
+  "enlace": "https://www.incibe.es/ciudadania/blog/compras-online-claves-para-comprar-con-seguridad",
+  "fecha": "2026-11-11",
+  "resumen": "Internet nos da posibilidades infinitas, es muy común que elijamos realizar compras online , aprovechando sus múltiples ventajas y, a su vez, exponiéndonos a los riesgos derivados de esta actividad.",
+  "emoji": "🛡️",
+  "protege": "El escudo bloquea las webs de estafa conocidas, también las que se esconden detrás de anuncios engañosos.",
+  "clave": "tiendas",
+  "fuente": "Consejo del INCIBE",
+  "web": "incibe.es"
+ },
+ {
   "titulo": "Cómo evitar y qué hacer si nos roban la identidad en redes sociales para suplantar nuestras cuentas",
   "enlace": "https://maldita.es/malditateexplica/20261104/que-hacer-robo-identidad-suplantan-cuentas-redes-sociales-como-evitarlo/",
   "fecha": "2026-11-04",
@@ -42,6 +64,50 @@
   "clave": "whatsapp",
   "fuente": "Maldita.es",
   "web": "maldita.es"
+ },
+ {
+  "titulo": "Configuraciones seguras para proteger tu correo electrónico",
+  "enlace": "https://www.incibe.es/ciudadania/blog/configuraciones-seguras-para-proteger-tu-correo-electronico",
+  "fecha": "2026-10-28",
+  "resumen": "Piensa, ¿cuántas veces has usado tu dirección de correo electrónico para acceder a una aplicación o plataforma?",
+  "emoji": "📲",
+  "protege": "Análisis de mis apps avisa de apps peligrosas y salta al instalar una de control remoto.",
+  "clave": "apps",
+  "fuente": "Consejo del INCIBE",
+  "web": "incibe.es"
+ },
+ {
+  "titulo": "Un falso concurso de baile permite a los ciberdelincuentes utilizar tu cuenta de WhatsApp",
+  "enlace": "https://www.incibe.es/ciudadania/avisos/un-falso-concurso-de-baile-permite-los-ciberdelincuentes-utilizar-tu-cuenta-de",
+  "fecha": "2026-10-21",
+  "resumen": "Mensajes de WhatsApp que solicitan votar por un familiar o conocido en un supuesto concurso de baile.",
+  "emoji": "🔐",
+  "protege": "Protección en mis cuentas te ayuda a activar la verificación en dos pasos de WhatsApp; y si llega un enlace, Analizar mensajes lo revisa.",
+  "clave": "whatsapp",
+  "fuente": "Aviso del INCIBE",
+  "web": "incibe.es"
+ },
+ {
+  "titulo": "Los ciberdelincuentes están utilizando cuentas de WhatsApp en iPhone sin actualizar para pedir dinero a sus contactos",
+  "enlace": "https://www.incibe.es/ciudadania/avisos/los-ciberdelincuentes-estan-utilizando-cuentas-de-whatsapp-en-iphone-sin",
+  "fecha": "2026-10-14",
+  "resumen": "Los mensajes solicitan dinero para resolver una supuesta urgencia y facilitan una cuenta bancaria para realizar el pago.",
+  "emoji": "🔐",
+  "protege": "Protección en mis cuentas te ayuda a activar la verificación en dos pasos de WhatsApp; y si llega un enlace, Analizar mensajes lo revisa.",
+  "clave": "whatsapp",
+  "fuente": "Aviso del INCIBE",
+  "web": "incibe.es"
+ },
+ {
+  "titulo": "Deep web y Dark web: descubre qué son y en qué se diferencian",
+  "enlace": "https://www.incibe.es/ciudadania/blog/deep-web-y-dark-web-descubre-que-son-y-en-que-se-diferencian",
+  "fecha": "2026-10-14",
+  "resumen": "¿Sabías que lo que ves a través de los navegadores web es solo la punta del iceberg?",
+  "emoji": "📩",
+  "protege": "Analizar mensajes revisa los enlaces y el escudo bloquea las webs de estafa conocidas.",
+  "clave": "mensajes",
+  "fuente": "Consejo del INCIBE",
+  "web": "incibe.es"
  },
  {
   "titulo": "Timos inmobiliarios en TikTok: cuentas que ofrecen pisos de alquiler a precios fuera de mercado y piden contactar solo por WhatsApp",
@@ -55,80 +121,14 @@
   "web": "maldita.es"
  },
  {
-  "titulo": "\"Págame o compartiré vídeos tuyos masturbándote\": cómo los timadores utilizan la sextorsión para hacerse con nuestro dinero",
-  "enlace": "https://maldita.es/malditatecnologia/20260813/timadores-sextorsion-secreto-correo-timo/",
-  "fecha": "2026-08-13",
-  "resumen": "¡Síguenos en el canal de WhatsApp ALERTA TIMO MALDITA y recibe nuestros avisos!",
-  "emoji": "🔐",
-  "protege": "Protección en mis cuentas te ayuda a activar la verificación en dos pasos de WhatsApp; y si llega un enlace, Analizar mensajes lo revisa.",
-  "clave": "whatsapp",
-  "fuente": "Maldita.es",
-  "web": "maldita.es"
- },
- {
-  "titulo": "\"Están cogiendo datos de reservas y te mandan un WhatsApp\": así intentan engañarte haciéndose pasar por el hotel que has reservado por Booking",
-  "enlace": "https://maldita.es/timo/20260805/mensaje-whatsapp-hotel-reserva-booking/",
-  "fecha": "2026-08-05",
-  "resumen": "¡Síguenos en el canal de WhatsApp ALERTA TIMO 🚨🚨🚨 y recibe nuestros avisos!",
-  "emoji": "🔐",
-  "protege": "Protección en mis cuentas te ayuda a activar la verificación en dos pasos de WhatsApp; y si llega un enlace, Analizar mensajes lo revisa.",
-  "clave": "whatsapp",
-  "fuente": "Maldita.es",
-  "web": "maldita.es"
- },
- {
-  "titulo": "\"Mamá se me ha mojado el móvil y no funciona\": cuidado con este SMS en el que se hacen pasar por tus hijos para pedirte dinero",
-  "enlace": "https://maldita.es/timo/20260703/mensaje-mama-se-me-ha-mojado-el-movil-y-no-funciona-enviame-un-mensaje-por-wasap-en-cuanto-puedas-a-este-nuevo-numero/",
-  "fecha": "2026-07-03",
-  "resumen": "Cuidado con este SMS porque es una versión del timo del “hijo en apuros” del que ya os hemos advertido: los timadores escriben un WhatsApp o en mensaje de texto a la víctima y se hacen pasar por sus hijos.",
-  "emoji": "🔐",
-  "protege": "Protección en mis cuentas te ayuda a activar la verificación en dos pasos de WhatsApp; y si llega un enlace, Analizar mensajes lo revisa.",
-  "clave": "whatsapp",
-  "fuente": "Maldita.es",
-  "web": "maldita.es"
- },
- {
-  "titulo": "No, SEUR no está enviando este SMS sobre dos intentos fallidos de entrega: es un caso de ‘smishing’ para robar tus datos",
-  "enlace": "https://maldita.es/timo/20260630/sms-de-seur-no-hemos-podido-entregar-su-paquete-tras-dos-intentos-verifique-sus-datos-o-sera-devuelto/",
-  "fecha": "2026-06-30",
-  "resumen": "SEUR no está enviando este SMS que avisa de que han intentado entregar un paquete en dos ocasiones sin éxito.",
-  "emoji": "📩",
-  "protege": "Analizar mensajes revisa los enlaces y el escudo bloquea las webs de estafa conocidas.",
-  "clave": "mensajes",
-  "fuente": "Maldita.es",
-  "web": "maldita.es"
- },
- {
-  "titulo": "La DGT no está enviando correos electrónicos advirtiendo de una multa pendiente de pago",
-  "enlace": "https://maldita.es/timo/20260630/dgt-correo-electronico-multa-pendiente-pago/",
-  "fecha": "2026-06-30",
-  "resumen": "El correo electrónico alerta de una supuesta multa de la Dirección General de Tráfico (DGT), pero es un caso de phishing para hacerse con tus datos personales y tu dinero.",
-  "emoji": "📩",
-  "protege": "Analizar mensajes revisa los enlaces y el escudo bloquea las webs de estafa conocidas.",
-  "clave": "mensajes",
-  "fuente": "Maldita.es",
-  "web": "maldita.es"
- },
- {
-  "titulo": "Cómo reconocer cuando una notificación de Hacienda no es real (y cómo comprobar cuando sí lo es)",
-  "enlace": "https://maldita.es/timo/20260609/como-reconocer-cuando-una-notificacion-de-hacienda-no-es-real-y-como-comprobar-cuando-si-lo-es/",
-  "fecha": "2026-06-09",
-  "resumen": "¡Síguenos en el canal de WhatsApp ALERTA TIMO 🚨🚨🚨 y recibe nuestros avisos!",
-  "emoji": "🔐",
-  "protege": "Protección en mis cuentas te ayuda a activar la verificación en dos pasos de WhatsApp; y si llega un enlace, Analizar mensajes lo revisa.",
-  "clave": "whatsapp",
-  "fuente": "Maldita.es",
-  "web": "maldita.es"
- },
- {
-  "titulo": "Ni RTVE ni Pedro Sánchez han promocionado la supuesta plataforma de inversión Quantum AI: no está autorizada y pretenden robar tus datos personales",
-  "enlace": "https://maldita.es/timo/20260424/quantumai-es-una-plataforma-de-inversion-autorizada/",
-  "fecha": "2026-04-24",
-  "resumen": "Desde el ordenador, el enlace lleva a una web que copia la identidad de Radio Televisión Española (RTVE) y asegura que con la supuesta plataforma de inversión Quantum AI se puede ganar hasta 40.000 euros al mes.",
-  "emoji": "📩",
-  "protege": "Analizar mensajes revisa los enlaces y el escudo bloquea las webs de estafa conocidas.",
-  "clave": "mensajes",
-  "fuente": "Maldita.es",
-  "web": "maldita.es"
+  "titulo": "Passkeys: inicia sesión sin contraseñas de forma segura",
+  "enlace": "https://www.incibe.es/ciudadania/blog/passkeys-inicia-sesion-sin-contrasenas-de-forma-segura",
+  "fecha": "2026-09-30",
+  "resumen": "Frente a las contraseñas alfanuméricas tradicionales, aparece un nuevo método de autenticación digital diseñado para reemplazarlas.",
+  "emoji": "🔎",
+  "protege": "Vigilar mis datos te avisa si tu correo aparece en una filtración.",
+  "clave": "datos",
+  "fuente": "Consejo del INCIBE",
+  "web": "incibe.es"
  }
 ]
