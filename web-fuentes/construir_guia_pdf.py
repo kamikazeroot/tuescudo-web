@@ -124,6 +124,9 @@ def pie(n, P):
 def construir_html(lang="es"):
     P = PDF[lang]
     guias = guias_de(lang)
+    # En el PDF, los enlaces entre guías llevan la dirección completa de la web.
+    web = "https://tuescudo.es/" + ("" if lang == "es" else f"{lang}/") + "guias/"
+    guias = [{**g, "escudo": [x.replace('href="traer-contrasenas.html"', f'href="{web}traer-contrasenas.html"') for x in g["escudo"]]} for g in guias]
     indice = "".join(f"<div>{icono(ICONO_GUIA[g['slug']])} {g['titulo']}</div>" for g in guias)
     hojas = [f"""<section class="hoja hoja-portada"><div class="portada">
   <div class="logo">{ESCUDO}<span>Tu<b>Escudo</b></span></div>

@@ -162,6 +162,7 @@ GUIAS = [
         ],
         "escudo": [
             "<strong>A miña libreta cifrada</strong> configura o xestor de contrasinais do móbil: ao rexistrarte invéntache un contrasinal seguro, gárdao e éncheo por ti. Ábrese coa túa pegada.",
+            "Tiñas os teus contrasinais en Google ou en Chrome? <a href=\"traer-contrasenas.html\">Tráeos á túa libreta nun momento</a>, sen escribir ningún.",
             "<strong>Protección nas miñas contas</strong> guíate paso a paso, e en voz alta se queres, para activar a verificación en dous pasos.",
             "<strong>Vixiar os meus datos</strong> avísache se o teu correo aparece nunha filtración e dille que facer.",
         ],

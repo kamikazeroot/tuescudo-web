@@ -17,6 +17,7 @@ from pathlib import Path
 
 import construir_clases
 import primeros_pasos
+import traer_contrasenas
 import sitio
 from textos import IDIOMAS, T, fecha
 
@@ -155,7 +156,8 @@ def construir_idioma(lang, avisos, idiomas):
       <p><a class="boton boton-principal" href="{raiz2}descargas/{t['pdf']}" download>{ico('printer')} {t['gi_pdf']}</a></p>
     </div>
     <div class="tarjetas">{"".join(tarjeta_guia(lang, g, "../") for g in guias)}</div>
-    <p style="text-align:center;margin-top:32px"><a class="boton boton-secundario" href="primeros-pasos.html">{ico('life-buoy')} {primeros_pasos.PASOS[lang]['titulo']}</a></p>
+    <p style="text-align:center;margin-top:32px"><a class="boton boton-secundario" href="primeros-pasos.html">{ico('life-buoy')} {primeros_pasos.PASOS[lang]['titulo']}</a>
+    <a class="boton boton-secundario" href="traer-contrasenas.html">{ico('key-round')} {traer_contrasenas.TRAER[lang]['titulo']}</a></p>
   </div>
 </section>"""
     escribir(lang, "guias/index.html", pag(f"{t['gi_titulo_pag']} · TuEscudo", t["gi_desc"], cuerpo, "guias/index.html", raiz2, "guias"))
@@ -216,6 +218,29 @@ def construir_idioma(lang, avisos, idiomas):
   </div>
 </section>"""
     escribir(lang, "guias/primeros-pasos.html", pag(f"{pp['titulo']} · TuEscudo".replace("TuEscudo · TuEscudo", "TuEscudo"), pp["desc"], cuerpo, "guias/primeros-pasos.html", raiz2, "guias"))
+
+    # Traer las contraseñas de Google a la libreta (enlazada desde la guía de contraseñas)
+    tc = traer_contrasenas.TRAER[lang]
+    ol = lambda xs: "<ol>" + "".join(f"<li>{x}</li>" for x in xs) + "</ol>"
+    cuerpo = f"""<section class="seccion">
+  <div class="contenedor guia">
+    <nav class="miga" aria-label="{t['g_estas']}"><a href="../index.html">{t['g_inicio']}</a> › <a href="index.html">{t['m_guias']}</a></nav>
+    <span class="chip">{ico('key-round')} {tc['chip']}</span>
+    <h1 style="margin-top:12px">{tc['titulo']}</h1>
+    <p class="entradilla">{tc['intro']}</p>
+    <h2>{tc['a_t']}</h2>
+    {ol(tc['a'])}
+    <p>{tc['a_nota']}</p>
+    <h2>{tc['b_t']}</h2>
+    {ol(tc['b'])}
+    <div class="caja-escudo">
+      <h2><svg aria-hidden="true" style="width:40px;height:40px"><use href="#escudo"/></svg>{tc['seg_t']}</h2>
+      {lista(tc['seg'])}
+      <a class="boton boton-principal" href="../index.html#descargar">{ico('download')} {t['g_quiero']}</a>
+    </div>
+  </div>
+</section>"""
+    escribir(lang, "guias/traer-contrasenas.html", pag(f"{tc['titulo']} · TuEscudo", tc["desc"], cuerpo, "guias/traer-contrasenas.html", raiz2, "guias"))
 
     # Privacidad
     cuerpo = pagina_fuente(lang, "privacidad.html").read_text(encoding="utf-8")

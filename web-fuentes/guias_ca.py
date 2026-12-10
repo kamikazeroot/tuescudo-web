@@ -162,6 +162,7 @@ GUIAS = [
         ],
         "escudo": [
             "<strong>La meva llibreta xifrada</strong> configura el gestor de contrasenyes del mòbil: en registrar-te t'inventa una contrasenya segura, la guarda i l'omple per tu. S'obre amb la teva empremta.",
+            "Tenies les contrasenyes a Google o a Chrome? <a href=\"traer-contrasenas.html\">Porta-les a la teva llibreta en un moment</a>, sense escriure'n cap.",
             "<strong>Protecció dels meus comptes</strong> et guia pas a pas, i en veu alta si vols, per activar la verificació en dos passos.",
             "<strong>Vigilar les meves dades</strong> t'avisa si el teu correu apareix en una filtració i et diu què has de fer.",
         ],

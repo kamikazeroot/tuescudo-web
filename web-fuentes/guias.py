@@ -178,6 +178,7 @@ GUIAS = [
         ],
         "escudo": [
             "<strong>Mi libreta cifrada</strong> configura el gestor de contraseñas del móvil: al registrarte te inventa una contraseña segura, la guarda y la rellena por ti. Se abre con tu huella.",
+            "¿Tenías tus contraseñas en Google o en Chrome? <a href=\"traer-contrasenas.html\">Tráelas a tu libreta en un momento</a>, sin escribir ninguna.",
             "<strong>Protección en mis cuentas</strong> te guía paso a paso, y en voz alta si quieres, para activar la verificación en dos pasos.",
             "<strong>Vigilar mis datos</strong> te avisa si tu correo aparece en una filtración y te dice qué hacer.",
         ],

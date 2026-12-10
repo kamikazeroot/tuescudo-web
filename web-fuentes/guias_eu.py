@@ -162,6 +162,7 @@ GUIAS = [
         ],
         "escudo": [
             "<strong>Nire koaderno zifratua</strong> atalak mugikorraren pasahitz-kudeatzailea konfiguratzen du: erregistratzean pasahitz seguru bat asmatzen dizu, gorde egiten du eta zure ordez betetzen du. Zure hatz-markarekin irekitzen da.",
+            "Pasahitzak Google-n edo Chrome-n zenituen? <a href=\"traer-contrasenas.html\">Ekarri itzazu zure koadernora une batean</a>, bat ere idatzi gabe.",
             "<strong>Nire kontuen babesa</strong> atalak urratsez urrats gidatzen zaitu, eta ozen nahi baduzu, bi urratseko egiaztapena aktibatzeko.",
             "<strong>Nire datuak zaindu</strong> atalak ohartarazten dizu zure posta filtrazio batean agertzen bada, eta zer egin esaten dizu.",
         ],
