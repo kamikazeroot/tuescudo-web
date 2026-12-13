@@ -88,28 +88,6 @@
   "web": "incibe.es"
  },
  {
-  "titulo": "Un falso concurso de baile permite a los ciberdelincuentes utilizar tu cuenta de WhatsApp",
-  "enlace": "https://www.incibe.es/ciudadania/avisos/un-falso-concurso-de-baile-permite-los-ciberdelincuentes-utilizar-tu-cuenta-de",
-  "fecha": "2026-10-21",
-  "resumen": "Mensajes de WhatsApp que solicitan votar por un familiar o conocido en un supuesto concurso de baile.",
-  "emoji": "🔐",
-  "protege": "Protección en mis cuentas te ayuda a activar la verificación en dos pasos de WhatsApp; y si llega un enlace, Analizar mensajes lo revisa.",
-  "clave": "whatsapp",
-  "fuente": "Aviso del INCIBE",
-  "web": "incibe.es"
- },
- {
-  "titulo": "Los ciberdelincuentes están utilizando cuentas de WhatsApp en iPhone sin actualizar para pedir dinero a sus contactos",
-  "enlace": "https://www.incibe.es/ciudadania/avisos/los-ciberdelincuentes-estan-utilizando-cuentas-de-whatsapp-en-iphone-sin",
-  "fecha": "2026-10-14",
-  "resumen": "Los mensajes solicitan dinero para resolver una supuesta urgencia y facilitan una cuenta bancaria para realizar el pago.",
-  "emoji": "🔐",
-  "protege": "Protección en mis cuentas te ayuda a activar la verificación en dos pasos de WhatsApp; y si llega un enlace, Analizar mensajes lo revisa.",
-  "clave": "whatsapp",
-  "fuente": "Aviso del INCIBE",
-  "web": "incibe.es"
- },
- {
   "titulo": "Deep web y Dark web: descubre qué son y en qué se diferencian",
   "enlace": "https://www.incibe.es/ciudadania/blog/deep-web-y-dark-web-descubre-que-son-y-en-que-se-diferencian",
   "fecha": "2026-10-14",
@@ -130,5 +108,27 @@
   "clave": "whatsapp",
   "fuente": "Maldita.es",
   "web": "maldita.es"
+ },
+ {
+  "titulo": "Passkeys: inicia sesión sin contraseñas de forma segura",
+  "enlace": "https://www.incibe.es/ciudadania/blog/passkeys-inicia-sesion-sin-contrasenas-de-forma-segura",
+  "fecha": "2026-09-30",
+  "resumen": "Frente a las contraseñas alfanuméricas tradicionales, aparece un nuevo método de autenticación digital diseñado para reemplazarlas.",
+  "emoji": "🔎",
+  "protege": "Vigilar mis datos te avisa si tu correo aparece en una filtración.",
+  "clave": "datos",
+  "fuente": "Consejo del INCIBE",
+  "web": "incibe.es"
+ },
+ {
+  "titulo": "Configuraciones de privacidad y recomendaciones en herramientas de IA: cómo proteger tus datos en el día a día",
+  "enlace": "https://www.incibe.es/ciudadania/blog/configuraciones-de-privacidad-y-recomendaciones-en-herramientas-de-ia-como-proteger",
+  "fecha": "2026-09-16",
+  "resumen": "El uso de herramientas basadas en inteligencia artificial (IA) se ha extendido de forma generalizada en muy poco tiempo.",
+  "emoji": "📲",
+  "protege": "Análisis de mis apps avisa de apps peligrosas y salta al instalar una de control remoto.",
+  "clave": "apps",
+  "fuente": "Consejo del INCIBE",
+  "web": "incibe.es"
  }
 ]
