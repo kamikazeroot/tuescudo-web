@@ -11,6 +11,17 @@
   "web": "maldita.es"
  },
  {
+  "titulo": "Un anuncio malicioso en Instagram puede comprometer un iPhone sin actualizar",
+  "enlace": "https://www.incibe.es/ciudadania/avisos/un-anuncio-malicioso-en-instagram-puede-comprometer-un-iphone-sin-actualizar",
+  "fecha": "2026-12-16",
+  "resumen": "Desde INCIBE hemos tenido conocimiento de un nuevo fraude muy similar al aviso publicado hace unas semanas en este mismo espacio.",
+  "emoji": "🛡️",
+  "protege": "El escudo bloquea las webs de estafa conocidas, también las que se esconden detrás de anuncios engañosos.",
+  "clave": "tiendas",
+  "fuente": "Aviso del INCIBE",
+  "web": "incibe.es"
+ },
+ {
   "titulo": "Buenas prácticas para comprar y vender seguro en aplicaciones de segunda mano",
   "enlace": "https://www.incibe.es/ciudadania/blog/buenas-practicas-para-comprar-y-vender-seguro-en-aplicaciones-de-segunda-mano",
   "fecha": "2026-12-09",
@@ -99,36 +110,25 @@
   "web": "incibe.es"
  },
  {
-  "titulo": "Deep web y Dark web: descubre qué son y en qué se diferencian",
-  "enlace": "https://www.incibe.es/ciudadania/blog/deep-web-y-dark-web-descubre-que-son-y-en-que-se-diferencian",
-  "fecha": "2026-10-14",
-  "resumen": "¿Sabías que lo que ves a través de los navegadores web es solo la punta del iceberg?",
-  "emoji": "📩",
-  "protege": "Analizar mensajes revisa los enlaces y el escudo bloquea las webs de estafa conocidas.",
-  "clave": "mensajes",
-  "fuente": "Consejo del INCIBE",
-  "web": "incibe.es"
- },
- {
-  "titulo": "Timos inmobiliarios en TikTok: cuentas que ofrecen pisos de alquiler a precios fuera de mercado y piden contactar solo por WhatsApp",
-  "enlace": "https://maldita.es/timo/20261006/tiktok-alquileres-pisos-inmbiliarias/",
-  "fecha": "2026-10-06",
-  "resumen": "En TikTok existen varios perfiles que aparentan ser agencias inmobiliarias con anuncios de pisos en distintas ciudades de España como Madrid, Málaga, Mataró o Valencia.",
+  "titulo": "Un falso concurso de baile permite a los ciberdelincuentes utilizar tu cuenta de WhatsApp",
+  "enlace": "https://www.incibe.es/ciudadania/avisos/un-falso-concurso-de-baile-permite-los-ciberdelincuentes-utilizar-tu-cuenta-de",
+  "fecha": "2026-10-21",
+  "resumen": "Mensajes de WhatsApp que solicitan votar por un familiar o conocido en un supuesto concurso de baile.",
   "emoji": "🔐",
   "protege": "Protección en mis cuentas te ayuda a activar la verificación en dos pasos de WhatsApp; y si llega un enlace, Analizar mensajes lo revisa.",
   "clave": "whatsapp",
-  "fuente": "Maldita.es",
-  "web": "maldita.es"
+  "fuente": "Aviso del INCIBE",
+  "web": "incibe.es"
  },
  {
-  "titulo": "Passkeys: inicia sesión sin contraseñas de forma segura",
-  "enlace": "https://www.incibe.es/ciudadania/blog/passkeys-inicia-sesion-sin-contrasenas-de-forma-segura",
-  "fecha": "2026-09-30",
-  "resumen": "Frente a las contraseñas alfanuméricas tradicionales, aparece un nuevo método de autenticación digital diseñado para reemplazarlas.",
-  "emoji": "🔎",
-  "protege": "Vigilar mis datos te avisa si tu correo aparece en una filtración.",
-  "clave": "datos",
-  "fuente": "Consejo del INCIBE",
+  "titulo": "Los ciberdelincuentes están utilizando cuentas de WhatsApp en iPhone sin actualizar para pedir dinero a sus contactos",
+  "enlace": "https://www.incibe.es/ciudadania/avisos/los-ciberdelincuentes-estan-utilizando-cuentas-de-whatsapp-en-iphone-sin",
+  "fecha": "2026-10-14",
+  "resumen": "Los mensajes solicitan dinero para resolver una supuesta urgencia y facilitan una cuenta bancaria para realizar el pago.",
+  "emoji": "🔐",
+  "protege": "Protección en mis cuentas te ayuda a activar la verificación en dos pasos de WhatsApp; y si llega un enlace, Analizar mensajes lo revisa.",
+  "clave": "whatsapp",
+  "fuente": "Aviso del INCIBE",
   "web": "incibe.es"
  }
 ]
