@@ -4,7 +4,7 @@ Los nombres de los pasos son los de la app (SetupSteps.kt y strings.xml, versió
 Cada paso: (icono, título, qué tocar, para qué sirve, tranquilidad).
 """
 
-ICONOS = ["bell-ring", "message-square-warning", "shield-check", "ban", "globe", "scan-qr-code", "phone-off",
+ICONOS = ["bell-ring", "message-square-warning", "shield-check", "globe", "scan-qr-code", "phone-off",
           "mail", "key-round", "octagon-alert", "battery-full", "smartphone"]
 
 PASOS = {
@@ -18,13 +18,12 @@ PASOS = {
         "quitar_t": "¿Y si quiero quitar un permiso?",
         "quitar": ["Casi todos se quitan en <strong>Ajustes → Aplicaciones → TuEscudo</strong>.",
                    "El navegador y el filtro de llamadas, en <strong>Ajustes → Aplicaciones → Aplicaciones predeterminadas</strong>.",
-                   "«Bloquear webs peligrosas», en <strong>Ajustes → DNS privado → Automático</strong>. Hazlo también si el móvil se queda sin internet o la wifi de un hotel no te deja entrar.",
+                   "Si activaste por tu cuenta el DNS privado, en <strong>Ajustes → DNS privado → Automático</strong>. Hazlo también si el móvil se queda sin internet o la wifi de un hotel no te deja entrar.",
                    "Si quitas algo sin querer, TuEscudo te dice qué falta y te lleva a ese paso con un toque."],
         "pasos": [
             ("Permiso para avisarte", "Toca «Dar permiso» y después «Permitir».", "Para que TuEscudo pueda avisarte cuando llega algo peligroso.", "Solo te avisa cuando hay algo que debes saber. Nunca envía publicidad."),
             ("Revisar tus mensajes", "Toca «Activar». Si sale una lista, toca TuEscudo. Activa el interruptor, toca «Permitir» y vuelve con la flecha de atrás.", "Para revisar los enlaces de tus SMS, Gmail y Outlook en cuanto llegan.", "El texto de tus mensajes no sale del móvil y no hacen falta tus contraseñas."),
             ("Escudo de protección", "Toca «Activar el escudo» y, en la ventana que sale, «Aceptar».", "Para bloquear webs de estafa y de virus en todas tus apps, y cifrar tu conexión en las wifis públicas. Android lo llama «VPN».", "No guarda un historial de las webs que visitas."),
-            ("Bloquear webs peligrosas", "Toca «Activar la protección». La dirección ya va copiada: en «DNS privado» elige «Nombre de host», toca el cuadro, elige TuEscudo (o pega) y toca «Guardar».", "Una protección más: bloquea las webs de estafa y de virus en todo el móvil, con wifi y con datos.", "Es un extra. Si te resulta complicado, puedes dejarlo: el escudo del paso anterior ya te protege."),
             ("Revisar los enlaces", "Toca «Elegir TuEscudo». En la ventana, marca TuEscudo y toca «Establecer como predeterminada».", "Para comprobar cada enlace al tocarlo, también los de WhatsApp, antes de que se abra.", "Tu navegador de siempre sigue ahí: los enlaces seguros se abren en él."),
             ("Escanear códigos QR", "Toca «Permitir la cámara» y elige «Mientras se usa la aplicación».", "Para decirte si un código QR lleva a una web de estafa antes de abrirla.", "La cámara solo lee el código: no hace fotos ni las guarda."),
             ("Filtro de llamadas", "Toca «Elegir TuEscudo». En la ventana, marca TuEscudo y toca «Establecer como predeterminada».", "Para frenar las llamadas comerciales y avisarte de las peligrosas antes de que contestes.", "No escucha ni graba tus llamadas. Tus contactos siempre suenan."),
@@ -45,13 +44,12 @@ PASOS = {
         "quitar_t": "I si vull treure un permís?",
         "quitar": ["Gairebé tots es treuen a <strong>Configuració → Aplicacions → TuEscudo</strong>.",
                    "El navegador i el filtre de trucades, a <strong>Configuració → Aplicacions → Aplicacions predeterminades</strong>.",
-                   "«Bloquejar webs perilloses», a <strong>Configuració → DNS privat → Automàtic</strong>. Fes-ho també si el mòbil es queda sense internet o la wifi d'un hotel no et deixa entrar.",
+                   "Si has activat pel teu compte el DNS privat, a <strong>Configuració → DNS privat → Automàtic</strong>. Fes-ho també si el mòbil es queda sense internet o la wifi d'un hotel no et deixa entrar.",
                    "Si treus alguna cosa sense voler, TuEscudo et diu què falta i t'hi porta amb un toc."],
         "pasos": [
             ("Permís per avisar-te", "Toca el botó i després «Permet».", "Perquè TuEscudo et pugui avisar quan arriba alguna cosa perillosa.", "Només t'avisa quan hi ha alguna cosa que has de saber. Mai no envia publicitat."),
             ("Revisar els teus missatges", "Toca el botó. Si surt una llista, toca TuEscudo. Activa l'interruptor, toca «Permet» i torna amb la fletxa enrere.", "Per revisar els enllaços dels teus SMS, Gmail i Outlook tan bon punt arriben.", "El text dels teus missatges no surt del mòbil i no calen les teves contrasenyes."),
             ("Escut de protecció", "Toca el botó i, a la finestra que surt, «Accepta».", "Per bloquejar webs d'estafa i de virus a totes les teves apps, i xifrar la connexió a les wifis públiques. Android en diu «VPN».", "No guarda un historial dels webs que visites."),
-            ("Bloquejar webs perilloses", "Toca el botó. L'adreça ja va copiada: a «DNS privat» tria «Nom d'amfitrió», toca el quadre, tria TuEscudo (o enganxa) i toca «Desa».", "Una protecció més: bloqueja els webs d'estafa i de virus a tot el mòbil, amb wifi i amb dades.", "És un extra. Si et resulta complicat, el pots deixar: l'escut del pas anterior ja et protegeix."),
             ("Revisar els enllaços", "Toca el botó. A la finestra, marca TuEscudo i toca «Defineix com a predeterminada».", "Per comprovar cada enllaç quan el toques, també els de WhatsApp, abans que s'obri.", "El teu navegador de sempre continua allà: els enllaços segurs s'hi obren."),
             ("Escanejar codis QR", "Toca el botó i tria «Mentre s'utilitza l'aplicació».", "Per dir-te si un codi QR porta a un web d'estafa abans d'obrir-lo.", "La càmera només llegeix el codi: no fa fotos ni les guarda."),
             ("Filtre de trucades", "Toca el botó. A la finestra, marca TuEscudo i toca «Defineix com a predeterminada».", "Per aturar les trucades comercials i avisar-te de les perilloses abans que contestis.", "No escolta ni grava les teves trucades. Els teus contactes sempre sonen."),
@@ -72,13 +70,12 @@ PASOS = {
         "quitar_t": "Eta baimen bat kendu nahi badut?",
         "quitar": ["Ia guztiak hemen kentzen dira: <strong>Ezarpenak → Aplikazioak → TuEscudo</strong>.",
                    "Nabigatzailea eta dei-iragazkia: <strong>Ezarpenak → Aplikazioak → Aplikazio lehenetsiak</strong>.",
-                   "«Webgune arriskutsuak blokeatu»: <strong>Ezarpenak → DNS pribatua → Automatikoa</strong>. Egin hori mugikorra internetik gabe geratzen bada edo hotel bateko wifiak sartzen uzten ez badizu ere.",
+                   "DNS pribatua zuk zeuk aktibatu bazenuen: <strong>Ezarpenak → DNS pribatua → Automatikoa</strong>. Egin hori mugikorra internetik gabe geratzen bada edo hotel bateko wifiak sartzen uzten ez badizu ere.",
                    "Nahi gabe zerbait kentzen baduzu, TuEscudok zer falta den esaten dizu eta ukitu batekin hara eramaten zaitu."],
         "pasos": [
             ("Abisatzeko baimena", "Ukitu botoia eta gero «Baimendu».", "Zerbait arriskutsua iristen denean TuEscudok abisatu ahal izateko.", "Jakin behar duzun zerbait dagoenean bakarrik abisatzen du. Inoiz ez du publizitaterik bidaltzen."),
             ("Zure mezuak berrikusi", "Ukitu botoia. Zerrenda bat agertzen bada, ukitu TuEscudo. Piztu etengailua, ukitu «Baimendu» eta itzuli atzera geziarekin.", "Zure SMS, Gmail eta Outlook mezuetako estekak iristen diren unean berrikusteko.", "Mezuen testua ez da mugikorretik ateratzen, eta ez dira zure pasahitzak behar."),
             ("Babes-ezkutua", "Ukitu botoia eta, agertzen den leihoan, «Ados».", "Aplikazio guztietan iruzur- eta birus-webguneak blokeatzeko, eta wifi publikoetan konexioa zifratzeko. Androidek «VPN» deitzen dio.", "Ez du bisitatzen dituzun webguneen historiarik gordetzen."),
-            ("Webgune arriskutsuak blokeatu", "Ukitu botoia. Helbidea kopiatuta dago: «DNS pribatua» atalean aukeratu ostalari-izena, ukitu laukia, aukeratu TuEscudo (edo itsatsi) eta ukitu «Gorde».", "Babes bat gehiago: iruzur- eta birus-webguneak blokeatzen ditu mugikor osoan, wifiarekin eta datuekin.", "Gehigarri bat da. Zaila egiten bazaizu, utz dezakezu: aurreko urratseko ezkutuak babesten zaitu."),
             ("Estekak berrikusi", "Ukitu botoia. Leihoan, markatu TuEscudo eta ukitu «Ezarri lehenetsi gisa».", "Esteka bakoitza ukitzean egiaztatzeko, WhatsAppekoak ere bai, ireki aurretik.", "Zure betiko nabigatzaileak hor jarraitzen du: esteka seguruak bertan irekitzen dira."),
             ("QR kodeak eskaneatu", "Ukitu botoia eta aukeratu «Aplikazioa erabili bitartean».", "QR kode batek iruzur-webgune batera eramaten duen esateko, ireki aurretik.", "Kamerak kodea bakarrik irakurtzen du: ez du argazkirik egiten ez gordetzen."),
             ("Dei-iragazkia", "Ukitu botoia. Leihoan, markatu TuEscudo eta ukitu «Ezarri lehenetsi gisa».", "Dei komertzialak gelditzeko eta arriskutsuez ohartarazteko, erantzun aurretik.", "Ez ditu zure deiak entzuten ez grabatzen. Zure kontaktuek beti joko dute."),
@@ -99,13 +96,12 @@ PASOS = {
         "quitar_t": "E se quero quitar un permiso?",
         "quitar": ["Case todos se quitan en <strong>Axustes → Aplicacións → TuEscudo</strong>.",
                    "O navegador e o filtro de chamadas, en <strong>Axustes → Aplicacións → Aplicacións predeterminadas</strong>.",
-                   "«Bloquear webs perigosas», en <strong>Axustes → DNS privado → Automático</strong>. Faino tamén se o móbil queda sen internet ou a wifi dun hotel non te deixa entrar.",
+                   "Se activaches pola túa conta o DNS privado, en <strong>Axustes → DNS privado → Automático</strong>. Faino tamén se o móbil queda sen internet ou a wifi dun hotel non te deixa entrar.",
                    "Se quitas algo sen querer, TuEscudo diche que falta e lévate a ese paso cun toque."],
         "pasos": [
             ("Permiso para avisarte", "Toca o botón e despois «Permitir».", "Para que TuEscudo poida avisarte cando chega algo perigoso.", "Só te avisa cando hai algo que debes saber. Nunca envía publicidade."),
             ("Revisar as túas mensaxes", "Toca o botón. Se sae unha lista, toca TuEscudo. Activa o interruptor, toca «Permitir» e volve coa frecha de atrás.", "Para revisar as ligazóns dos teus SMS, Gmail e Outlook en canto chegan.", "O texto das túas mensaxes non sae do móbil e non fan falta os teus contrasinais."),
             ("Escudo de protección", "Toca o botón e, na xanela que sae, «Aceptar».", "Para bloquear webs de estafa e de virus en todas as túas apps, e cifrar a conexión nas wifis públicas. Android chámalle «VPN».", "Non garda un historial das webs que visitas."),
-            ("Bloquear webs perigosas", "Toca o botón. O enderezo xa vai copiado: en «DNS privado» escolle «Nome de host», toca o cadro, escolle TuEscudo (ou pega) e toca «Gardar».", "Unha protección máis: bloquea as webs de estafa e de virus en todo o móbil, con wifi e con datos.", "É un extra. Se che resulta complicado, podes deixalo: o escudo do paso anterior xa te protexe."),
             ("Revisar as ligazóns", "Toca o botón. Na xanela, marca TuEscudo e toca «Establecer como predeterminada».", "Para comprobar cada ligazón ao tocala, tamén as de WhatsApp, antes de que se abra.", "O teu navegador de sempre segue aí: as ligazóns seguras ábrense nel."),
             ("Escanear códigos QR", "Toca o botón e escolle «Mentres se usa a aplicación».", "Para dicirche se un código QR leva a unha web de estafa antes de abrila.", "A cámara só le o código: non fai fotos nin as garda."),
             ("Filtro de chamadas", "Toca o botón. Na xanela, marca TuEscudo e toca «Establecer como predeterminada».", "Para frear as chamadas comerciais e avisarte das perigosas antes de que contestes.", "Non escoita nin grava as túas chamadas. Os teus contactos sempre soan."),

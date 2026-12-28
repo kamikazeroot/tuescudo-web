@@ -32,7 +32,7 @@ P = {
                 ("key-round", "Contraseñas y cuentas", "Contraseñas seguras sin recordarlas y verificación en dos pasos."),
                 ("user-search", "Vigilar mis datos", "Aviso si tu correo aparece en una filtración."),
                 ("life-buoy", "Botón SOS 017", "Ayuda con un solo toque.")],
-        "gratis": "Gratis · Sin anuncios · Sin suscripción · Para móviles Android<br>En castellano, català, euskara y galego<br>Próximamente en Google Play",
+        "gratis": "Gratis · Sin anuncios · Sin suscripción · Para móviles Android<br>En castellano, català, euskara y galego<br>Descárgala en Google Play",
     },
     "ca": {
         "titulo": "Guia per protegir-te de les estafes al mòbil",
@@ -65,7 +65,7 @@ P = {
                 ("key-round", "Contrasenyes i comptes", "Contrasenyes segures sense recordar-les i verificació en dos passos."),
                 ("user-search", "Vigilar les meves dades", "Avís si el teu correu apareix en una filtració."),
                 ("life-buoy", "Botó SOS 017", "Ajuda amb un sol toc.")],
-        "gratis": "Gratis · Sense anuncis · Sense subscripció · Per a mòbils Android<br>En castellà, català, basc i gallec<br>Aviat a Google Play",
+        "gratis": "Gratis · Sense anuncis · Sense subscripció · Per a mòbils Android<br>En castellà, català, basc i gallec<br>Descarrega-la a Google Play",
     },
     "gl": {
         "titulo": "Guía para protexerte das estafas no móbil",
@@ -98,7 +98,7 @@ P = {
                 ("key-round", "Contrasinais e contas", "Contrasinais seguros sen lembralos e verificación en dous pasos."),
                 ("user-search", "Vixiar os meus datos", "Aviso se o teu correo aparece nunha filtración."),
                 ("life-buoy", "Botón SOS 017", "Axuda cun só toque.")],
-        "gratis": "Gratis · Sen anuncios · Sen subscrición · Para móbiles Android<br>En castelán, catalán, éuscaro e galego<br>Proximamente en Google Play",
+        "gratis": "Gratis · Sen anuncios · Sen subscrición · Para móbiles Android<br>En castelán, catalán, éuscaro e galego<br>Descárgaa en Google Play",
     },
     "eu": {
         "titulo": "Mugikorreko iruzurretatik babesteko gida",
@@ -131,6 +131,6 @@ P = {
                 ("key-round", "Pasahitzak eta kontuak", "Pasahitz seguruak gogoratu gabe eta bi urratseko egiaztapena."),
                 ("user-search", "Nire datuak zaindu", "Abisua zure posta filtrazio batean agertzen bada."),
                 ("life-buoy", "SOS 017 botoia", "Laguntza ukitu bakar batez.")],
-        "gratis": "Doan · Iragarkirik gabe · Harpidetzarik gabe · Android mugikorretarako<br>Gaztelaniaz, katalanez, euskaraz eta galegoz<br>Laster Google Playn",
+        "gratis": "Doan · Iragarkirik gabe · Harpidetzarik gabe · Android mugikorretarako<br>Gaztelaniaz, katalanez, euskaraz eta galegoz<br>Deskargatu Google Playn",
     },
 }

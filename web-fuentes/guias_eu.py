@@ -48,7 +48,7 @@ GUIAS = [
         ],
         "escudo": [
             "<strong>Kode pribatua:</strong> telefonoz hitz egiten ari zarela bankuko edo WhatsAppeko kode bat iristen bazaizu, TuEscudok pantaila gorri batekin estaltzen du mugikorrari begiratzean: «Zure bankuko inork ez dizu eskatuko; eskatzen badizute, eseki». Ezezagun batek deitzen badu, gainera, dardara egiten du eta ahots batek esaten dizu belarrira.",
-            "<strong>Deien blokeoa</strong> atalak dei komertzialak (400rekin hasten direnak) eta ordainpekoak geldiarazten ditu, eta ohartarazi egiten dizu zenbaki ezkutu batek edo atzerriko batek deitzen duenean.",
+            "<strong>Deien blokeoa</strong> atalak dei komertzialak (400rekin hasten direnak), ordainpekoak eta atzerrikoak geldiarazten ditu, eta ohartarazi egiten dizu zenbaki ezkutu batek deitzen duenean.",
             "Norbaitek urruneko kontroleko aplikazio bat instalatzeko konbentzitzen bazaitu, <strong>Nire aplikazioen azterketa</strong> atalak alarma jotzen du: «Hau instalatzeko eskatu dizute?».",
         ],
         "fuentes": [INCIBE, AYUDA_017],

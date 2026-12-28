@@ -93,7 +93,7 @@
   "fecha": "2026-11-13",
   "resumen": "El mensaje menciona al “Instituto Nacional de Estadísticas y Censos”, pero en España no hay ninguna institución llamada así , sino que se refiere al organismo estadístico de Argentina (INDEC) .",
   "emoji": "📞",
-  "protege": "Bloqueo de llamadas frena las comerciales y avisa de números ocultos y del extranjero.",
+  "protege": "Bloqueo de llamadas frena las comerciales y las del extranjero, y avisa de números ocultos.",
   "clave": "llamadas",
   "fuente": "Maldita.es",
   "web": "maldita.es"

@@ -54,7 +54,7 @@ GUIAS = [
         ],
         "escudo": [
             "<strong>Código privado:</strong> si te llega un código del banco o de WhatsApp mientras hablas por teléfono, TuEscudo lo tapa con una pantalla roja al mirar el móvil: «Nadie de tu banco te lo pedirá; si te lo piden, cuelga». Si llama un desconocido, además vibra y te lo dice una voz al oído.",
-            "<strong>Bloqueo de llamadas</strong> frena las comerciales (las que empiezan por 400) y las de pago, y te avisa cuando llama un número oculto o del extranjero.",
+            "<strong>Bloqueo de llamadas</strong> frena las comerciales (las que empiezan por 400), las de pago y las del extranjero, y te avisa cuando llama un número oculto.",
             "Si alguien te convence para instalar una app de control remoto, <strong>Análisis de mis apps</strong> salta con una alarma: «¿Te han pedido instalar esto?».",
         ],
         "fuentes": [INCIBE, AYUDA_017],

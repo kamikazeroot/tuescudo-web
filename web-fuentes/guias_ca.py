@@ -48,7 +48,7 @@ GUIAS = [
         ],
         "escudo": [
             "<strong>Codi privat:</strong> si t'arriba un codi del banc o de WhatsApp mentre parles per telèfon, TuEscudo el tapa amb una pantalla vermella quan mires el mòbil: «Ningú del teu banc te'l demanarà; si te'l demanen, penja». Si truca un desconegut, a més vibra i t'ho diu una veu a l'orella.",
-            "<strong>Bloqueig de trucades</strong> atura les comercials (les que comencen per 400) i les de pagament, i t'avisa quan truca un número ocult o de l'estranger.",
+            "<strong>Bloqueig de trucades</strong> atura les comercials (les que comencen per 400), les de pagament i les de l'estranger, i t'avisa quan truca un número ocult.",
             "Si algú et convenç perquè instal·lis una app de control remot, <strong>Anàlisi de les meves apps</strong> salta amb una alarma: «T'han demanat que instal·lis això?».",
         ],
         "fuentes": [INCIBE, AYUDA_017],

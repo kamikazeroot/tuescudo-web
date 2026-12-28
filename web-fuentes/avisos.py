@@ -25,7 +25,7 @@ PROTECCION = [
     (r"\bqr\b", "📷", "Escanear QR te dice a dónde lleva un código antes de abrirlo."),
     (r"wifi|wi-fi|red p[uú]blica", "📶", "En wifis públicas TuEscudo cifra todo solo y avisa de las wifis falsas."),
     (r"whatsapp|vincular", "🔐", "Protección en mis cuentas te ayuda a activar la verificación en dos pasos de WhatsApp; y si llega un enlace, Analizar mensajes lo revisa."),
-    (r"llamad|vishing", "📞", "Bloqueo de llamadas frena las comerciales y avisa de números ocultos y del extranjero."),
+    (r"llamad|vishing", "📞", "Bloqueo de llamadas frena las comerciales y las del extranjero, y avisa de números ocultos."),
     (r"\bapps?\b|aplicaci[oó]n|instal|apk|malware|troyano", "📲", "Análisis de mis apps avisa de apps peligrosas y salta al instalar una de control remoto."),
     (r"tienda|anuncio|compra", "🛡️", "El escudo bloquea las webs de estafa conocidas, también las que se esconden detrás de anuncios engañosos."),
     (r"sms|smishing|correo|email|mensaje|enlace|phishing|suplant|notificaci", "📩",

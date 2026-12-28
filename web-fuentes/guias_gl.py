@@ -48,7 +48,7 @@ GUIAS = [
         ],
         "escudo": [
             "<strong>Código privado:</strong> se che chega un código do banco ou de WhatsApp mentres falas por teléfono, TuEscudo tápao cunha pantalla vermella ao mirar o móbil: «Ninguén do teu banco cho pedirá; se cho piden, colga». Se chama un descoñecido, ademais vibra e díchoo unha voz ao oído.",
-            "<strong>Bloqueo de chamadas</strong> detén as comerciais (as que empezan por 400) e as de pagamento, e avísate cando chama un número oculto ou do estranxeiro.",
+            "<strong>Bloqueo de chamadas</strong> detén as comerciais (as que empezan por 400), as de pagamento e as do estranxeiro, e avísate cando chama un número oculto.",
             "Se alguén te convence para instalar unha app de control remoto, <strong>Análise das miñas apps</strong> salta cunha alarma: «Pedíronche instalar isto?».",
         ],
         "fuentes": [INCIBE, AYUDA_017],
