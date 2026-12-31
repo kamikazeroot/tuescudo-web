@@ -1,5 +1,16 @@
 [
  {
+  "titulo": "¿Una supuesta multa sin pagar? Cuidado con los timos que suplantan a la DGT",
+  "enlace": "https://maldita.es/malditobulo/20261231/dgt-phishing-sms-multa-correo/",
+  "fecha": "2026-12-31",
+  "resumen": "Entérate primero Síguenos en WhatsApp \"> ¿Hay un nuevo timo circulando?",
+  "emoji": "🔐",
+  "protege": "Protección en mis cuentas te ayuda a activar la verificación en dos pasos de WhatsApp; y si llega un enlace, Analizar mensajes lo revisa.",
+  "clave": "whatsapp",
+  "fuente": "Maldita.es",
+  "web": "maldita.es"
+ },
+ {
   "titulo": "¿Es realmente quien dice ser? Aprende a identificar comunicaciones legítimas y evita caer en engaños",
   "enlace": "https://www.incibe.es/ciudadania/blog/es-realmente-quien-dice-ser-aprende-identificar-comunicaciones-legitimas-y-evita",
   "fecha": "2026-12-23",
@@ -8,17 +19,6 @@
   "protege": "Analizar mensajes revisa los enlaces y el escudo bloquea las webs de estafa conocidas.",
   "clave": "mensajes",
   "fuente": "Consejo del INCIBE",
-  "web": "incibe.es"
- },
- {
-  "titulo": "Recomendaciones de ciberseguridad ante ciberincidentes",
-  "enlace": "https://www.incibe.es/ciudadania/avisos/recomendaciones-de-ciberseguridad-ante-ciberincidentes",
-  "fecha": "2026-12-22",
-  "resumen": "Ante los recientes ciberataques a empresas y organismos públicos, desde INCIBE te recordamos que los ciberdelincuentes pueden aprovechar la situación para suplantación de identidad de las entidades, realizar estafas…",
-  "emoji": "📩",
-  "protege": "Analizar mensajes revisa los enlaces y el escudo bloquea las webs de estafa conocidas.",
-  "clave": "mensajes",
-  "fuente": "Aviso del INCIBE",
   "web": "incibe.es"
  },
  {
@@ -31,17 +31,6 @@
   "clave": "whatsapp",
   "fuente": "Maldita.es",
   "web": "maldita.es"
- },
- {
-  "titulo": "Un anuncio malicioso en Instagram puede comprometer un iPhone sin actualizar",
-  "enlace": "https://www.incibe.es/ciudadania/avisos/un-anuncio-malicioso-en-instagram-puede-comprometer-un-iphone-sin-actualizar",
-  "fecha": "2026-12-16",
-  "resumen": "Desde INCIBE hemos tenido conocimiento de un nuevo fraude muy similar al aviso publicado hace unas semanas en este mismo espacio.",
-  "emoji": "🛡️",
-  "protege": "El escudo bloquea las webs de estafa conocidas, también las que se esconden detrás de anuncios engañosos.",
-  "clave": "tiendas",
-  "fuente": "Aviso del INCIBE",
-  "web": "incibe.es"
  },
  {
   "titulo": "Buenas prácticas para comprar y vender seguro en aplicaciones de segunda mano",
@@ -128,6 +117,17 @@
   "emoji": "📲",
   "protege": "Análisis de mis apps avisa de apps peligrosas y salta al instalar una de control remoto.",
   "clave": "apps",
+  "fuente": "Consejo del INCIBE",
+  "web": "incibe.es"
+ },
+ {
+  "titulo": "Deep web y Dark web: descubre qué son y en qué se diferencian",
+  "enlace": "https://www.incibe.es/ciudadania/blog/deep-web-y-dark-web-descubre-que-son-y-en-que-se-diferencian",
+  "fecha": "2026-10-14",
+  "resumen": "¿Sabías que lo que ves a través de los navegadores web es solo la punta del iceberg?",
+  "emoji": "📩",
+  "protege": "Analizar mensajes revisa los enlaces y el escudo bloquea las webs de estafa conocidas.",
+  "clave": "mensajes",
   "fuente": "Consejo del INCIBE",
   "web": "incibe.es"
  }
